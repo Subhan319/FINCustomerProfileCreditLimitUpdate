@@ -1,0 +1,2530 @@
+<html lang="en" class="oj-agent-os-windows oj-agent-browser-chrome"><head>
+    <script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="signinModule/signin-main" src="./signinModule/signin-main.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="translations/resources/nls/idaas-translations" src="./translations/resources/nls/idaas-translations.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="ojtranslations/nls/en-US/localeElements" src="./../lib/@oracle/oraclejet/dist/js/libs/oj/resources/nls/en-US/localeElements.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="ojtranslations/nls/en-US/timezoneData" src="./../lib/@oracle/oraclejet/dist/js/libs/oj/resources/nls/en-US/timezoneData.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="ojtranslations/nls/en/localeElements" src="./../lib/@oracle/oraclejet/dist/js/libs/oj/resources/nls/en/localeElements.js"></script><base href="/ui/v1/public/25.3.195-260403143506/dist/">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id="idcs-signin-title-logo" rel="icon" href="commonModule/asset/oracle-favicon.ico" type="image/x-icon">
+    <link type="text/css" rel="stylesheet" href="dashboardModule/style/ojuxIconFont.css">
+    <title>Cloud Sign In</title>
+
+
+    
+    
+    <link rel="stylesheet" href="../lib/@oracle/oraclejet/dist/css/redwood/oj-redwood-min.css" type="text/css">
+    <link rel="stylesheet" href="commonModule/style/helper.css">
+
+    <link id="idcs-signin-style-link" rel="stylesheet" href="signinModule/style/redwood/signin.css" type="text/css">
+    <link rel="stylesheet" href="commonModule/style/font-icon.css">
+    
+
+    <script>
+      var GlobalConfig = {
+                  browserPreferredLocale: 'en-US',
+                  preferredLanguage: 'en',
+                  clientLoggingConfig: '{"isLogEnabled":false,"logLevel":"WARN","timeout":10000}',
+                  buildTimestamp: '2026-04-03T14:35:00+00:00',
+                  version: '25.3.195-260403143506',
+                  brandName: '',
+                  realm: 'oc1',
+                  loginCtx: 'eyJsb2NhbElEUHMiOnsiVXNlck5hbWVQYXNzd29yZCI6IlVzZXJuYW1lLVBhc3N3b3JkIn0sInJlbW90ZUlkcHMiOlt7ImlkIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvM2I2MTg0NjMtOTM1Mi00ZmE0LWE2N2MtMTEyZGEyODM3YzI5LyIsIm5hbWUiOiJBRFBTU08iLCJpY29uVXJsIjoibnVsbCJ9XSwic3RhdGUiOiJxOTBGR0lDaVV2ejB4OEFzaWNQODkwTWN6UUJNSGlUOS1NWTk0Q2F4RmtBIiwia2VlcE1lU2lnbmVkSW5FbmFibGVkIjpmYWxzZSwidXNlck5hbWVSZXF1aXJlZCI6ZmFsc2UsImlkY3NfYXBwX3Jlc291cmNlX3VybCI6Imh0dHBzOi8vZmEtZXd6eC1kZXYzLXNhYXNmYXByb2QxLmZhLm9jcy5vcmFjbGVjbG91ZC5jb206NDQzL2ZzY21VSS9hZGZBdXRoZW50aWNhdGlvbiIsImNsaWVudF9pZCI6ImQ5NThmMGE1YzMyZDQ1Yjk5NzkxNzViOWM2ZWEzODZjX0FQUElEIiwic2hvd01lc3NhZ2VGb3JSZUF1dGgiOmZhbHNlLCJpc0FwcEFsbG93ZWRGb3JPbmVJZGVudGl0eSI6ZmFsc2V9',
+                  isSsoCookiePresent: 'true',
+                  features: '{"usercategory.based.mfa.enforcement":true,"user.capabilities.attribute.map.support":true,"ui.signin.new.ux":true,"ui.signin.henosis":true,"ui.redirect.idcs.to.oci":true,"ui.login.locale.selector":true,"ui.login.fa.supported.languages":true,"ui.hide.accesstoken.in.htmlpage":true,"ui.console.announce.upcoming.migration":true,"tas.integration.with.iam.domain":true,"stripe.resource.ocid":true,"stripe.api":true,"sso.grantauthz.grpmembership.optimize":true,"social.idp.relay.param":true,"social":true,"sm.stripe.support.oracleAppsFeature":true,"sm.stripe.support.force.delete":true,"sm.stripe.servicetypeoverridden.limit":true,"sm.stripe.retry.bulk.operations":true,"sm.replication.shard.using.sql.feature":true,"sm.enable.mrl.feature.flag":true,"sm.enable.mfa.secondary.domain":true,"sm.enable.mfa.ociconsolepolicy.consent":true,"sm.enable.mfa.default.domain":true,"sm.disallow.write.operations.in.dr":true,"sm.appservices.signOnPolicy.support":true,"sm.appservices.serviceTypeCheck.support":true,"sm.appservices.restrict.idcs.approles":true,"sm.appservices.restrict.create.and.del":true,"sm.appservices.restrict.all.operations":true,"sm.appservices.response.new.attributes":true,"sm.appservices.patch.me.geo.fix":true,"sm.appservices.patch.clientSecret.block":true,"sm.appservices.no.client.secret.get":true,"sm.appservices.manual.set.cs.block":true,"sm.appservices.get.noreturn.clientSecret":true,"sm.appservices.enforce.clientip.for.bt":true,"sm.appservices.domain.license.type.sync":true,"sm.appservices.delete.retryWithAsync":true,"sm.appservices.delete.dangling.app.role":true,"sm.appservices.cross.tenancy.access":true,"sm.appservices.createServiceAdmin.block":true,"saml.sp.validator":true,"saml.signingcert.notifications":true,"saml.signingcert.logging":true,"saml.session.state.update.fix":true,"saml.jit.user.provisioning":true,"saml.jit.groupmapping":true,"saml.idp.validator":true,"saml.idp.setpartnerid.from.metadata":true,"saml.idp.initiated.relaystate.validation":true,"saml.evaluatemappedattr.useadminapi":true,"saml.error.display":true,"saml.cookie.data.growth.fix":true,"pdb.config.feature":true,"opc.infa.token.hardening":true,"oauth2.tokens.exchange.henosis":true,"oauth2.tokens.claims.customclaims":true,"oauth2.token.mtls":true,"oauth2.token.metering.external":true,"oauth2.token.exchange.spnegotoupst":true,"oauth2.token.exchange.jwttoupst":true,"oauth2.success.meter":true,"oauth2.opcapp.restrict.idcs.approles":true,"oauth2.jwe":true,"oauth2.failure.meter":true,"oauth2.apps.ipchecking":true,"notification.use.lastverifiedemail":true,"notification.publish.channel.metrics":true,"notification.ons.failover":true,"notification.henosis.email.templates":true,"notification.enable.ons.sms":true,"notification.enable.idcs.wns":true,"notification.enable.idcs.fcm":true,"notification.enable.idcs.apns":true,"notification.enable.ed.default.sender":true,"notification.enable.ed.custom.sender":true,"notification.emailtemplate.update.block":true,"notification.drop.expired.mfa":true,"notification.dkim.replication.completed":true,"notification.cns.smart.failover":true,"notification.cns.failover":true,"notification.cns.automatic.failover":true,"notification.auto.verify.allowed.sender":true,"mfa":true,"metering.usage.reporting":true,"import.upd.lastmod.to.now.for.all.rows":true,"import.retain.hashed.password.error.csv":true,"import.export.datetime.in.milliseconds":true,"import.del.existing.user.if.faid.exists":true,"import.common.metadata.attributes":true,"import.cmva.attributes":true,"idp.enforcement.based.on.appresourceurl":true,"identity.user.update.ec.optimize":true,"identity.user.self.registration":true,"identity.user.member.ida.approle":true,"identity.skip.pwdhistory.pwdautogen":true,"identity.pwd.mgmt.skippwdvalidation":true,"identity.password.reset.return.otp":true,"identity.group.based.passwordpolicy":true,"identity.accrecovery.additionalfactors":true,"idcs.resource.oci.tagging":true,"idcs.resource.oci.rqs":true,"idcs.replication.snapshot":true,"idcs.replication.log":true,"idcs.oci.tenant.status.check":true,"idcs.oci.replication":true,"idcs.oci.audit.v2":true,"idcs.oci.allow.tagslug.backfill":true,"idcs.deprecateddate.sunset.disallow.api":true,"idcs.cmva.attributes.pagination":true,"idcs.bulkcreate.ignoreduplicates":true,"federated.login.support.mrl":true,"export.user.hierarchy":true,"export.filesplit.escaping":true,"discovery.mtls.port.remove":true,"disallow.crosstenant.approle.elevation":true,"authz.integration.with.iam.authz":true,"authz.enable.security.zones.authz":true,"authz.enable.nbac.authz":true,"authz.bearertoken.check.iam.authz":true,"authn.user.not.found.allowed.limit":true,"approle.delete.group.emptyida":true,"appmgmt.provisioning.scim.apps":true,"appmgmt.provisioning.any.apps":true,"appmgmt.expire.sts.clientsecret":true,"appmgmt.dynamicresourcegroups":true,"appmgmt.default.mappedaction.removal":true,"appmgmt.ad.sync.metrics":true,"appmgmt.ad.inbound.sync":true,"appmgmt.ad.high.availability":true,"appmgmt.ad.client.errors.fix":true,"application.syncReport.stop.succeedRprt":true,"application.sync.pending":true,"application.sync.forceRefreshAccessToken":true,"application.sync.duplicateuid.fix":true,"application.sync.advancesynctoken":true,"application.stop.grant.atug.nonconapp":true,"application.opcinternalscope.allow":true,"application.opcapp.attributeconfig":true,"application.nonopc.internalscope.deny":true,"application.myapps.indirectgrantedapps":true,"application.managedapp.lifecycle":true,"application.managed.sync.updatesynctoken":true,"application.managed.account.owner.link":true,"application.group.nonuniquedisplayname":true,"application.grants.grantReval":true,"application.grants.eval":true,"application.grant.grpmembership.noexpand":true,"application.grant.filter":true,"application.grant.evaluation.job":true,"application.fa.role.only.sync":true,"application.create.jobschedule.optimize":true,"application.clientsecret.hash":true,"application.aws.replace":true,"application.approle.members.limit":true,"application.app.cmva.limit":true,"app.secret.dont.generate.or.return":true,"app.grantreval.checkexistingmvavalues":true,"app.dynamicep.noop.repllog.suppress":true,"app.clientsecret.prev.grace.period":true,"app.clientsecret.default.prefix":true,"admin.usercategory":true,"admin.user.updatePwdAndIsFederated":true,"admin.user.update.skip.notify.ref.remove":true,"admin.user.serviceUser":true,"admin.user.service.authz":true,"admin.user.protect.ida.from.nonida":true,"admin.user.preferredUiLandingPage":true,"admin.user.import.bypass.event.publish":true,"admin.user.iam.support.accounts":true,"admin.user.iam.credential.types":true,"admin.user.group.membership.limit":true,"admin.user.fed.canUseConsolePassword":true,"admin.user.fa.localizedDisplayNames":true,"admin.user.escape.multi.value.delimiter":true,"admin.user.delete.lastida.sec.domain":true,"admin.user.changes.while.inactive":true,"admin.user.avoid.rehashing.password":true,"admin.user.app.faguid.identifier":true,"admin.sudoRole":true,"admin.resource.lock.operations":true,"admin.opcapp.operation.restriction":true,"admin.group.recompile.iam.policies":true,"admin.grant.block.idcsapprole.opcapp":true,"admin.fa.ids.search":true,"admin.dont.publish.noop.events":true,"admin.disallow.concurrent.update":true,"admin.disallow.concurrent.force.delete":true,"admin.concurrent.pwdreset.sameuser.limit":true,"active.policy.delete.blocked":true,"access.x509.auth":true,"access.usernamefirst.auth":true,"access.sso.x509.eku":true,"access.sso.policy.pass.idptype":true,"access.sso.idcs.console.mfa.enforcement":true,"access.social.jit.provisioning":true,"access.signon.policy.risk.collection":true,"access.signon.policy.network.sources":true,"access.optimized.user.group.clientapi":true,"access.multi.region.login":true,"access.mfa.skip.optionalenrollment":true,"access.mfa.push.login.url":true,"access.mfa.push.cache.support":true,"access.mfa.otp.flooding.prevention":true,"access.mfa.ociconsolepolicy.consent":true,"access.mfa.ociconsolelogin.consent":true,"access.mfa.fido.authentication":true,"access.mfa.factor.totp":true,"access.mfa.factor.sms":true,"access.mfa.factor.push":true,"access.mfa.factor.phonecall":true,"access.mfa.factor.duosecurity.v2":true,"access.mfa.factor.duosecurity":true,"access.mfa.fa.myconsole":true,"access.mfa.enduser.enrollment":true,"access.kmsi.support":true,"access.hosted.signin":true,"access.hashfragment.support":true,"access.gateway.app":true,"access.cloudgate.infra.cors":true,"access.cloudgate.encryption.gcm":true,"access.cloudgate.cors":true,"access.cloudgate.cookie.split":true,"access.adaptive.security":true,"SSOSync":true,"AdvancedReporting":true}',
+                  domainHomeRegion: 'me-dubai-1',
+                  domainDisplayName: 'ewzxdev3',
+                  tenantName: 'adportspaas',
+                  regionName: 'me-dubai-idcs-1',
+                  brandingSettings: 'JTdCJTIyaWQlMjIlM0ElMjJCcmFuZGluZ1NldHRpbmdzJTIyJTJDJTIyY3VzdG9tQnJhbmRpbmclMjIlM0FmYWxzZSUyQyUyMnRpbWV6b25lJTIyJTNBJTIyQW1lcmljYSUyRkNoaWNhZ28lMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJlbiUyMiUyQyUyMnByZWZlcnJlZExhbmd1YWdlJTIyJTNBJTIyZW4lMjIlMkMlMjJjb21wYW55TmFtZXMlMjIlM0ElNUIlN0IlMjJsb2NhbGUlMjIlM0ElMjJubCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJjcyUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJkYSUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJodSUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJybyUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJydSUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJzayUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJzdiUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJ0aCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJ0ciUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJociUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJlbCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJzbCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJwbCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJkZSUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJlbiUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJlcyUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJmciUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJpdCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJwdCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJ6aC1IYW5zJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnpoLUhhbnQlMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMmFkcG9ydHNwYWFzJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyamElMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMmFkcG9ydHNwYWFzJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIya28lMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMmFkcG9ydHNwYWFzJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIybm8lMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMmFkcG9ydHNwYWFzJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyZnItQ0ElMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMmFkcG9ydHNwYWFzJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyZmklMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMmFkcG9ydHNwYWFzJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyc3ItTGF0biUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJwdC1CUiUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJzciUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlN0QlNUQlMkMlMjJsb2dpblRleHRzJTIyJTNBJTVCJTdCJTIybG9jYWxlJTIyJTNBJTIybmwlMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMkFhbm1lbGRlbiUyMGJpaiUyME9yYWNsZSUyMENsb3VkJTIwYWNjb3VudCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMmNzJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJQJUM1JTk5aWhsJUMzJUExJUM1JUExZW4lQzMlQUQlMjBrJTIwJUMzJUJBJUM0JThEdHUlMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMmRhJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJMb2dvbiUyMHRpbCUyME9yYWNsZSUyMENsb3VkLWtvbnRvJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyaHUlMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkLWZpJUMzJUIzayUyMC0lMjBCZWplbGVudGtleiVDMyVBOXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJybyUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyQ29uZWN0YXJlJTIwbGElMjBjb250dWwlMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnJ1JTIyJTJDJTIydmFsdWUlMjIlM0ElMjIlRDAlOTIlRDElODUlRDAlQkUlRDAlQjQlMjAlRDAlQjIlMjAlRDElODMlRDElODclRDAlQjUlRDElODIlRDAlQkQlRDElODMlRDElOEUlMjAlRDAlQjclRDAlQjAlRDAlQkYlRDAlQjglRDElODElRDElOEMlMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnNrJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJQcmlobCVDMyVBMXNlbmllJTIwZG8lMjBrb250YSUyMHNsdSVDNSVCRWJ5JTIwT3JhY2xlJTIwQ2xvdWQlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJzdiUyMiUyQyUyMnZhbHVlJTIyJTNBJTIySW5sb2dnbmluZyUyMHAlQzMlQTUlMjBPcmFjbGUlMjBDbG91ZC1rb250byUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnRoJTIyJTJDJTIydmFsdWUlMjIlM0ElMjIlRTAlQjglODElRTAlQjglQjIlRTAlQjglQTMlRTAlQjklODAlRTAlQjglODIlRTAlQjklODklRTAlQjglQjIlRTAlQjglQUElRTAlQjglQjklRTAlQjklODglRTAlQjglQTMlRTAlQjglQjAlRTAlQjglOUElRTAlQjglOUElRTAlQjklODElRTAlQjglQUQlRTAlQjglODQlRTAlQjklODAlRTAlQjglODQlRTAlQjglQjIlRTAlQjglOTclRTAlQjklOEMlRTAlQjglODIlRTAlQjglQUQlRTAlQjglODclMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnRyJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJPcmFjbGUlMjBCdWx1dCUyMEhlc2FiJUM0JUIxJTIwR2lyaSVDNSU5RmklMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJociUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyUHJpamF2YSUyMG5hJTIwcmElQzQlOER1biUyMHphJTIwT3JhY2xlJTIwQ2xvdWQlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJlbCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyJUNFJUEzJUNGJThEJUNFJUJEJUNFJUI0JUNFJUI1JUNGJTgzJUNFJUI3JTIwJUNGJTgzJUNGJTg0JUNFJUJGJUNFJUJEJTIwJUNFJUJCJUNFJUJGJUNFJUIzJUNFJUIxJUNGJTgxJUNFJUI5JUNFJUIxJUNGJTgzJUNFJUJDJUNGJThDJTIwT3JhY2xlJTIwQ2xvdWQlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJzbCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyVnBpcyUyMHYlMjByYSVDNCU4RHVuJTIwT3JhY2xlJTIwQ2xvdWQlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJwbCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyTG9nb3dhbmllJTIwbmElMjBrb25jaWUlMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMmRlJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJPcmFjbGUlMjBDbG91ZC1BY2NvdW50YW5tZWxkdW5nJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyZW4lMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkJTIwQWNjb3VudCUyMFNpZ24lMjBJbiUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMmVzJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJDb25leGklQzMlQjNuJTIwYSUyMGxhJTIwY3VlbnRhJTIwZGUlMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMmZyJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJDb25uZXhpb24lMjAlQzMlQTAlMjB1biUyMGNvbXB0ZSUyME9yYWNsZSUyMENsb3VkJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyaXQlMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMkNvbm5lc3Npb25lJTIwYWxsJ2FjY291bnQlMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnB0JTIyJTJDJTIydmFsdWUlMjIlM0ElMjJFbnRyYWRhJTIwZW0lMjBTZXNzJUMzJUEzbyUyMG5hJTIwQ29udGElMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnpoLUhhbnMlMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkJTIwJUU4JUI0JUE2JUU2JTg4JUI3JUU3JTk5JUJCJUU1JUJEJTk1JTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyemgtSGFudCUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyT3JhY2xlJTIwQ2xvdWQlMjAlRTUlQjglQjMlRTYlODglQjYlRTclOTklQkIlRTUlODUlQTUlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJqYSUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyT3JhY2xlJTIwQ2xvdWQlRTMlODIlQTIlRTMlODIlQUIlRTMlODIlQTYlRTMlODMlQjMlRTMlODMlODglRTMlODElQUUlRTMlODIlQjUlRTMlODIlQTQlRTMlODMlQjMlRTMlODIlQTQlRTMlODMlQjMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJrbyUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyT3JhY2xlJTIwQ2xvdWQlMjAlRUElQjMlODQlRUMlQTAlOTUlMjAlRUMlODIlQUMlRUMlOUQlQjglRUMlOUQlQjglMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJubyUyMiUyQyUyMnZhbHVlJTIyJTNBJTIyUCVDMyVBNWxvZ2dpbmclMjBmb3IlMjBPcmFjbGUlMjBDbG91ZC1rb250byUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMmZyLUNBJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJDb25uZXhpb24lMjBhdSUyMGNvbXB0ZSUyME9yYWNsZSUyMENsb3VkJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIyZmklMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkJTIwLXRpbGluJTIwc2lzJUMzJUE0JUMzJUE0bmtpcmphdXMlMjIlN0QlMkMlN0IlMjJsb2NhbGUlMjIlM0ElMjJzci1MYXRuJTIyJTJDJTIydmFsdWUlMjIlM0ElMjJQcmlqYXZhJTIwbmElMjBuYWxvZyUyME9yYWNsZSUyMENsb3VkJTIyJTdEJTJDJTdCJTIybG9jYWxlJTIyJTNBJTIycHQtQlIlMjIlMkMlMjJ2YWx1ZSUyMiUzQSUyMkFjZXNzbyUyMCVDMyVBMCUyMENvbnRhJTIwZG8lMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCUyQyU3QiUyMmxvY2FsZSUyMiUzQSUyMnNyJTIyJTJDJTIydmFsdWUlMjIlM0ElMjIlRDAlOUYlRDElODAlRDAlQjglRDElOTglRDAlQjAlRDAlQjIlRDAlQjAlMjAlRDAlQkQlRDAlQjAlMjAlRDAlQkQlRDAlQjAlRDAlQkIlRDAlQkUlRDAlQjMlMjBPcmFjbGUlMjBDbG91ZCUyMiU3RCU1RCUyQyUyMmltYWdlcyUyMiUzQSU1QiU3QiUyMnZhbHVlJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZpZGNzLTNlMDBhZWRiMWQzMzRiYTJhZjg4MmU2NmNkNGY1MjlhLmlkZW50aXR5Lm9yYWNsZWNsb3VkLmNvbSUzQTQ0MyUyRnVpJTJGdjElMkZwdWJsaWMlMkZjb21tb24lMkZhc3NldCUyRmRlZmF1bHRCcmFuZGluZyUyRm9yYWNsZS1kZXNrdG9wLWxvZ28uZ2lmJTIyJTJDJTIydHlwZSUyMiUzQSUyMmRlc2t0b3AlMjBsb2dvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLW1vYmlsZS1sb2dvLmdpZiUyMiUyQyUyMnR5cGUlMjIlM0ElMjJtb2JpbGUlMjBsb2dvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLWRlc2t0b3AtcG9ydGFsLWhlYWRlci5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIyZGVza3RvcCUyMHBvcnRhbCUyMGhlYWRlciUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZpZGNzLTNlMDBhZWRiMWQzMzRiYTJhZjg4MmU2NmNkNGY1MjlhLmlkZW50aXR5Lm9yYWNsZWNsb3VkLmNvbSUzQTQ0MyUyRnVpJTJGdjElMkZwdWJsaWMlMkZjb21tb24lMkZhc3NldCUyRmRlZmF1bHRCcmFuZGluZyUyRm9yYWNsZS1tb2JpbGUtcG9ydGFsLWhlYWRlci5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIybW9iaWxlJTIwcG9ydGFsJTIwaGVhZGVyJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLWVtYWlsLWhlYWRlci5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIyZW1haWwlMjBoZWFkZXIlMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGaWRjcy0zZTAwYWVkYjFkMzM0YmEyYWY4ODJlNjZjZDRmNTI5YS5pZGVudGl0eS5vcmFjbGVjbG91ZC5jb20lM0E0NDMlMkZ1aSUyRnYxJTJGcHVibGljJTJGY29tbW9uJTJGYXNzZXQlMkZkZWZhdWx0QnJhbmRpbmclMkZvcmFjbGUtc2VsZi1yZWdpc3RyYXRpb24tcHJvZmlsZS1oZWFkZXItbG9nby5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIyc2VsZiUyMHJlZ2lzdHJhdGlvbiUyMHByb2ZpbGUlMjBoZWFkZXIlMjBsb2dvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLXNlbGYtcmVnaXN0cmF0aW9uLXByb2ZpbGUtZm9vdGVyLWxvZ28ucG5nJTIyJTJDJTIydHlwZSUyMiUzQSUyMnNlbGYlMjByZWdpc3RyYXRpb24lMjBwcm9maWxlJTIwZm9vdGVyJTIwbG9nbyUyMiU3RCU1RCUyQyUyMmhpZGVDb250aW51ZVRvU2lnbk9uQWZ0ZXJQYXNzd29yZFJlc2V0JTIyJTNBZmFsc2UlMkMlMjJkZWZhdWx0Q29tcGFueU5hbWVzJTIyJTNBJTVCJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMm5sJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmNzJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmRhJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmh1JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnJvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnJ1JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnNrJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnN2JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnRoJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnRyJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmhyJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmVsJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnNsJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnBsJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmRlJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmVuJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmVzJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmZyJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMml0JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnB0JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnpoLUhhbnMlMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMmFkcG9ydHNwYWFzJTIyJTJDJTIybG9jYWxlJTIyJTNBJTIyemgtSGFudCUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJqYSUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJrbyUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJubyUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJmci1DQSUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJmaSUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyYWRwb3J0c3BhYXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJzci1MYXRuJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnB0LUJSJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJhZHBvcnRzcGFhcyUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnNyJTIyJTdEJTVEJTJDJTIyZGVmYXVsdExvZ2luVGV4dHMlMjIlM0ElNUIlN0IlMjJ2YWx1ZSUyMiUzQSUyMkFhbm1lbGRlbiUyMGJpaiUyME9yYWNsZSUyMENsb3VkJTIwYWNjb3VudCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMm5sJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJQJUM1JTk5aWhsJUMzJUExJUM1JUExZW4lQzMlQUQlMjBrJTIwJUMzJUJBJUM0JThEdHUlMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmNzJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJMb2dvbiUyMHRpbCUyME9yYWNsZSUyMENsb3VkLWtvbnRvJTIyJTJDJTIybG9jYWxlJTIyJTNBJTIyZGElMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkLWZpJUMzJUIzayUyMC0lMjBCZWplbGVudGtleiVDMyVBOXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJodSUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyQ29uZWN0YXJlJTIwbGElMjBjb250dWwlMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnJvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjIlRDAlOTIlRDElODUlRDAlQkUlRDAlQjQlMjAlRDAlQjIlMjAlRDElODMlRDElODclRDAlQjUlRDElODIlRDAlQkQlRDElODMlRDElOEUlMjAlRDAlQjclRDAlQjAlRDAlQkYlRDAlQjglRDElODElRDElOEMlMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnJ1JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJQcmlobCVDMyVBMXNlbmllJTIwZG8lMjBrb250YSUyMHNsdSVDNSVCRWJ5JTIwT3JhY2xlJTIwQ2xvdWQlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJzayUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIySW5sb2dnbmluZyUyMHAlQzMlQTUlMjBPcmFjbGUlMjBDbG91ZC1rb250byUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnN2JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjIlRTAlQjglODElRTAlQjglQjIlRTAlQjglQTMlRTAlQjklODAlRTAlQjglODIlRTAlQjklODklRTAlQjglQjIlRTAlQjglQUElRTAlQjglQjklRTAlQjklODglRTAlQjglQTMlRTAlQjglQjAlRTAlQjglOUElRTAlQjglOUElRTAlQjklODElRTAlQjglQUQlRTAlQjglODQlRTAlQjklODAlRTAlQjglODQlRTAlQjglQjIlRTAlQjglOTclRTAlQjklOEMlRTAlQjglODIlRTAlQjglQUQlRTAlQjglODclMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnRoJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJPcmFjbGUlMjBCdWx1dCUyMEhlc2FiJUM0JUIxJTIwR2lyaSVDNSU5RmklMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJ0ciUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyUHJpamF2YSUyMG5hJTIwcmElQzQlOER1biUyMHphJTIwT3JhY2xlJTIwQ2xvdWQlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJociUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyJUNFJUEzJUNGJThEJUNFJUJEJUNFJUI0JUNFJUI1JUNGJTgzJUNFJUI3JTIwJUNGJTgzJUNGJTg0JUNFJUJGJUNFJUJEJTIwJUNFJUJCJUNFJUJGJUNFJUIzJUNFJUIxJUNGJTgxJUNFJUI5JUNFJUIxJUNGJTgzJUNFJUJDJUNGJThDJTIwT3JhY2xlJTIwQ2xvdWQlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJlbCUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyVnBpcyUyMHYlMjByYSVDNCU4RHVuJTIwT3JhY2xlJTIwQ2xvdWQlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJzbCUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyTG9nb3dhbmllJTIwbmElMjBrb25jaWUlMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnBsJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJPcmFjbGUlMjBDbG91ZC1BY2NvdW50YW5tZWxkdW5nJTIyJTJDJTIybG9jYWxlJTIyJTNBJTIyZGUlMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkJTIwQWNjb3VudCUyMFNpZ24lMjBJbiUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmVuJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJDb25leGklQzMlQjNuJTIwYSUyMGxhJTIwY3VlbnRhJTIwZGUlMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMmVzJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJDb25uZXhpb24lMjAlQzMlQTAlMjB1biUyMGNvbXB0ZSUyME9yYWNsZSUyMENsb3VkJTIyJTJDJTIybG9jYWxlJTIyJTNBJTIyZnIlMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMkNvbm5lc3Npb25lJTIwYWxsJ2FjY291bnQlMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMml0JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJFbnRyYWRhJTIwZW0lMjBTZXNzJUMzJUEzbyUyMG5hJTIwQ29udGElMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnB0JTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJPcmFjbGUlMjBDbG91ZCUyMCVFOCVCNCVBNiVFNiU4OCVCNyVFNyU5OSVCQiVFNSVCRCU5NSUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnpoLUhhbnMlMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkJTIwJUU1JUI4JUIzJUU2JTg4JUI2JUU3JTk5JUJCJUU1JTg1JUE1JTIyJTJDJTIybG9jYWxlJTIyJTNBJTIyemgtSGFudCUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyT3JhY2xlJTIwQ2xvdWQlRTMlODIlQTIlRTMlODIlQUIlRTMlODIlQTYlRTMlODMlQjMlRTMlODMlODglRTMlODElQUUlRTMlODIlQjUlRTMlODIlQTQlRTMlODMlQjMlRTMlODIlQTQlRTMlODMlQjMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJqYSUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyT3JhY2xlJTIwQ2xvdWQlMjAlRUElQjMlODQlRUMlQTAlOTUlMjAlRUMlODIlQUMlRUMlOUQlQjglRUMlOUQlQjglMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJrbyUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyUCVDMyVBNWxvZ2dpbmclMjBmb3IlMjBPcmFjbGUlMjBDbG91ZC1rb250byUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMm5vJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJDb25uZXhpb24lMjBhdSUyMGNvbXB0ZSUyME9yYWNsZSUyMENsb3VkJTIyJTJDJTIybG9jYWxlJTIyJTNBJTIyZnItQ0ElMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMk9yYWNsZSUyMENsb3VkJTIwLXRpbGluJTIwc2lzJUMzJUE0JUMzJUE0bmtpcmphdXMlMjIlMkMlMjJsb2NhbGUlMjIlM0ElMjJmaSUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyUHJpamF2YSUyMG5hJTIwbmFsb2clMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnNyLUxhdG4lMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMkFjZXNzbyUyMCVDMyVBMCUyMENvbnRhJTIwZG8lMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnB0LUJSJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjIlRDAlOUYlRDElODAlRDAlQjglRDElOTglRDAlQjAlRDAlQjIlRDAlQjAlMjAlRDAlQkQlRDAlQjAlMjAlRDAlQkQlRDAlQjAlRDAlQkIlRDAlQkUlRDAlQjMlMjBPcmFjbGUlMjBDbG91ZCUyMiUyQyUyMmxvY2FsZSUyMiUzQSUyMnNyJTIyJTdEJTVEJTJDJTIyZGVmYXVsdEltYWdlcyUyMiUzQSU1QiU3QiUyMnZhbHVlJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZpZGNzLTNlMDBhZWRiMWQzMzRiYTJhZjg4MmU2NmNkNGY1MjlhLmlkZW50aXR5Lm9yYWNsZWNsb3VkLmNvbSUzQTQ0MyUyRnVpJTJGdjElMkZwdWJsaWMlMkZjb21tb24lMkZhc3NldCUyRmRlZmF1bHRCcmFuZGluZyUyRm9yYWNsZS1kZXNrdG9wLWxvZ28uZ2lmJTIyJTJDJTIydHlwZSUyMiUzQSUyMmRlc2t0b3AlMjBsb2dvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLW1vYmlsZS1sb2dvLmdpZiUyMiUyQyUyMnR5cGUlMjIlM0ElMjJtb2JpbGUlMjBsb2dvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLWRlc2t0b3AtcG9ydGFsLWhlYWRlci5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIyZGVza3RvcCUyMHBvcnRhbCUyMGhlYWRlciUyMiU3RCUyQyU3QiUyMnZhbHVlJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZpZGNzLTNlMDBhZWRiMWQzMzRiYTJhZjg4MmU2NmNkNGY1MjlhLmlkZW50aXR5Lm9yYWNsZWNsb3VkLmNvbSUzQTQ0MyUyRnVpJTJGdjElMkZwdWJsaWMlMkZjb21tb24lMkZhc3NldCUyRmRlZmF1bHRCcmFuZGluZyUyRm9yYWNsZS1tb2JpbGUtcG9ydGFsLWhlYWRlci5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIybW9iaWxlJTIwcG9ydGFsJTIwaGVhZGVyJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLWVtYWlsLWhlYWRlci5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIyZW1haWwlMjBoZWFkZXIlMjIlN0QlMkMlN0IlMjJ2YWx1ZSUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGaWRjcy0zZTAwYWVkYjFkMzM0YmEyYWY4ODJlNjZjZDRmNTI5YS5pZGVudGl0eS5vcmFjbGVjbG91ZC5jb20lM0E0NDMlMkZ1aSUyRnYxJTJGcHVibGljJTJGY29tbW9uJTJGYXNzZXQlMkZkZWZhdWx0QnJhbmRpbmclMkZvcmFjbGUtc2VsZi1yZWdpc3RyYXRpb24tcHJvZmlsZS1oZWFkZXItbG9nby5wbmclMjIlMkMlMjJ0eXBlJTIyJTNBJTIyc2VsZiUyMHJlZ2lzdHJhdGlvbiUyMHByb2ZpbGUlMjBoZWFkZXIlMjBsb2dvJTIyJTdEJTJDJTdCJTIydmFsdWUlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmlkY3MtM2UwMGFlZGIxZDMzNGJhMmFmODgyZTY2Y2Q0ZjUyOWEuaWRlbnRpdHkub3JhY2xlY2xvdWQuY29tJTNBNDQzJTJGdWklMkZ2MSUyRnB1YmxpYyUyRmNvbW1vbiUyRmFzc2V0JTJGZGVmYXVsdEJyYW5kaW5nJTJGb3JhY2xlLXNlbGYtcmVnaXN0cmF0aW9uLXByb2ZpbGUtZm9vdGVyLWxvZ28ucG5nJTIyJTJDJTIydHlwZSUyMiUzQSUyMnNlbGYlMjByZWdpc3RyYXRpb24lMjBwcm9maWxlJTIwZm9vdGVyJTIwbG9nbyUyMiU3RCU1RCUyQyUyMmZhUG9kQmFzZVVybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGZmEtZXd6eC1kZXYzLXNhYXNmYXByb2QxLmZhLm9jcy5vcmFjbGVjbG91ZC5jb20lMjIlMkMlMjJzaWduSW5QYWdlRm9yZ290UGFzc3dvcmRMaW5rJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZmYS1ld3p4LWRldjMtc2Fhc2ZhcHJvZDEuZmEub2NzLm9yYWNsZWNsb3VkLmNvbSUyRmhjbUNvcmUlMkZmYWNlcyUyRkZvcmdvdFBhc3N3b3JkJTIyJTdE',
+              };
+      var SigninConfig = {};
+    </script>
+
+    <script src="signinModule/signin.js" defer=""></script>
+    
+    
+    <script src="signinModule/signin.min.js" defer=""></script>
+  <style type="text/css">idcs-card:not(.oj-complete) {
+  visibility: hidden;
+}
+idcs-card .idcs-card-card-panel > .oj-panel {
+  padding: 0;
+  border: 1px solid #DAE2E9;
+  box-shadow: 0 2px 4px #7D7D7D;
+}
+idcs-card header  {
+  border-bottom: 1px solid #DAE2E9;
+}
+idcs-card .idcs-card-no-actions  {
+  margin-top: 35px;
+}
+idcs-graphic-name-detail-menu-list-view-item:not(.oj-complete) {
+  visibility: hidden;
+}
+idcs-list-view-item:not(.oj-complete) {
+  visibility: hidden;
+}
+idcs-list-view-item .idcs-list-view-item-checkbox-column {
+  width: 50px;
+}
+idcs-list-view-item .idcs-list-view-item-graphic-column {
+  width: 100px;
+}
+idcs-list-view-item .idcs-list-view-item-action-controls-column {
+  width: 70px;
+}
+idcs-list-view-item .idcs-list-view-item-with-graphic .idcs-list-view-item-title-and-detail-column {
+  max-width: calc(100% - 220px);
+}
+idcs-list-view-item .idcs-list-view-item-without-graphic .idcs-list-view-item-title-and-detail-column {
+  max-width: calc(100% - 120px);
+}oj-idaas-boilerplate:not(.oj-complete) {
+  visibility: hidden;
+}
+oj-idaas-boilerplate .oj-idaas-boilerplate-icon  {
+  color: #E4E9EE;
+}
+oj-idaas-boilerplate .oj-idaas-boilerplate-header  {
+  color: #333333;
+}
+oj-idaas-boilerplate .oj-idaas-boilerplate-description  {
+  margin-left: 20%;
+  margin-right: 20%;
+  margin-top: 5px;
+  color: #666666;
+}
+idcs-avatar:not(.oj-complete) {
+  visibility: hidden; 
+}
+idcs-avatar {
+  display: inline-block; 
+}
+idcs-avatar :not(.oj-hicontrast) .idcs-avatar-background-image .idcs-avatar-initials {
+  opacity: 0; 
+}
+idcs-avatar .oj-hicontrast .idcs-avatar-background-image .idcs-avatar-initials {
+  opacity: 1; 
+}
+idcs-avatar .idcs-avatar-background-image {
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  border-radius: 50%;
+  -webkit-align-self: stretch;
+  align-self: stretch;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  display: -webkit-flex;
+  display: flex; 
+}
+idcs-avatar .idcs-avatar-outer {
+  border-radius: 50%;
+  border: 1px solid #878C90;
+  box-sizing: border-box;
+  display: block;
+  position: relative;  
+}
+idcs-avatar .idcs-avatar-outer.idcs-avatar-has-initials.idcs-avatar-theme-dark {
+  color: #FFFFFF;
+  background-color: #737580; 
+}
+idcs-avatar .idcs-avatar-outer.idcs-avatar-has-initials.idcs-avatar-theme-light {
+  color: #333333;
+  background-color: #D9D9D9;
+}
+idcs-avatar .idcs-avatar-inner {
+  border-radius: 50%;  
+  box-sizing: border-box;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  display: -webkit-flex;
+  display: flex; 
+}
+idcs-avatar .idcs-avatar-outer::after {
+  content: '';
+  display: block;
+  position: absolute;
+  border-radius: 50%;
+  border: 0px solid transparent;
+  box-sizing: border-box; 
+}
+idcs-avatar .idcs-avatar-initials {
+  text-overflow: ellipsis;
+  overflow: hidden; 
+}
+idcs-avatar .idcs-avatar-placeholder {
+  background-repeat: no-repeat;
+  border-radius: 50%; 
+}
+idcs-avatar .idcs-avatar-xxs.idcs-avatar-has-initials.idcs-avatar-outer::after,
+idcs-avatar .idcs-avatar-xs.idcs-avatar-has-initials.idcs-avatar-outer::after {
+  border-color: rgba(0, 0, 0, 0.189);
+  top: -1px;
+  left: -1px; 
+}
+idcs-avatar .idcs-avatar-xxs.idcs-avatar-outer {
+  padding: 2px; 
+}
+idcs-avatar .idcs-avatar-xxs.idcs-avatar-has-initials.idcs-avatar-outer::after {
+  width: 38px;
+  height: 38px;
+  border-width: 1px; 
+}
+idcs-avatar .idcs-avatar-xxs .idcs-avatar-inner {
+  font-size: 16px;
+  font-weight: 400;
+  width: 32px;
+  height: 32px; 
+}
+idcs-avatar .idcs-avatar-xxs .idcs-avatar-placeholder,
+idcs-avatar .idcs-avatar-group-image .idcs-avatar-xxs .idcs-avatar-placeholder {
+  font-size: 1px; 
+}
+idcs-avatar .idcs-avatar-xs.idcs-avatar-outer {
+  padding: 3px; 
+}
+idcs-avatar .idcs-avatar-xs.idcs-avatar-has-initials.idcs-avatar-outer::after {
+  width: 56px;
+  height: 56px;
+  border-width: 1px; 
+}
+idcs-avatar .idcs-avatar-xs .idcs-avatar-inner {
+  font-size: 18px;
+  font-weight: 400;
+  width: 48px;
+  height: 48px; 
+}
+idcs-avatar .idcs-avatar-xs .idcs-avatar-placeholder,
+idcs-avatar .idcs-avatar-group-image .idcs-avatar-xs .idcs-avatar-placeholder {
+  font-size: 1.5px; 
+}
+idcs-avatar .idcs-avatar-sm.idcs-avatar-outer {
+  padding: 4px; 
+}
+idcs-avatar .idcs-avatar-sm .idcs-avatar-inner {
+  height: 64px;
+  width: 64px;
+  font-size: 24px;
+  font-weight: 300; 
+}
+idcs-avatar .idcs-avatar-sm .idcs-avatar-placeholder,
+idcs-avatar .idcs-avatar-group-image .idcs-avatar-sm .idcs-avatar-placeholder {
+  font-size: 2px; 
+}
+idcs-avatar .idcs-avatar-outer {
+  padding: 4px; 
+}
+idcs-avatar .idcs-avatar-inner {
+  height: 96px;
+  width: 96px;
+  font-size: 36px;
+  font-weight: 200; 
+}
+idcs-avatar .idcs-avatar-placeholder,
+idcs-avatar .idcs-avatar-group-image .idcs-avatar-placeholder {
+  font-size: 3px; 
+}
+idcs-avatar .idcs-avatar-lg.idcs-avatar-outer {
+  padding: 5px; 
+}
+idcs-avatar .idcs-avatar-lg .idcs-avatar-inner {
+  height: 144px;
+  width: 144px;
+  font-size: 54px;
+  font-weight: 200; 
+}
+idcs-avatar .idcs-avatar-lg .idcs-avatar-placeholder,
+idcs-avatar .idcs-avatar-group-image .idcs-avatar-lg .idcs-avatar-placeholder {
+  font-size: 4.5px; 
+}
+idcs-avatar .idcs-avatar-xl.idcs-avatar-outer {
+  padding: 6px; 
+}
+idcs-avatar .idcs-avatar-xl .idcs-avatar-inner {
+  height: 192px;
+  width: 192px;
+  font-size: 72px;
+  font-weight: 200; 
+}
+idcs-avatar .idcs-avatar-xl .idcs-avatar-placeholder,
+idcs-avatar .idcs-avatar-group-image .idcs-avatar-xl .idcs-avatar-placeholder {
+  font-size: 6px; 
+}
+idcs-avatar .idcs-avatar-xxl.idcs-avatar-outer,
+idcs-avatar .idcs-avatar-xl.idcs-avatar-outer {
+  border-width: 2px; 
+}
+idcs-avatar .idcs-avatar-xxl.idcs-avatar-outer {
+  padding: 8px; 
+}
+idcs-avatar .idcs-avatar-xxl .idcs-avatar-inner {
+  height: 256px;
+  width: 256px;
+  font-size: 96px;
+  font-weight: 200; 
+}
+idcs-avatar .idcs-avatar-xxl .idcs-avatar-placeholder,
+idcs-avatar .idcs-avatar-group-image .idcs-avatar-xxl .idcs-avatar-placeholder {
+  font-size: 8px; 
+}idcs-base-toolbar .idcs-base-toolbar-container {
+  background-color: #EBEDEE;
+}
+idcs-base-toolbar .idcs-base-toolbar-vertical {
+  padding: 8px 12px;
+}
+idcs-page-header .idcs-page-header {
+  min-height: 66px;
+  background-color: #027BC7;
+}
+idcs-page-header .idcs-page-header.redwood {
+  min-height: 66px;
+  background-color: #3a3632;
+}
+idcs-page-header .idcs-page-header.redwood::after {
+  content: '';
+  position: absolute;
+  width: calc(100% + 2px);
+  height: 8px;
+  background: url(data:image/png;base64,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);
+  background: var(--alloy-chBgBase, url(data:image/png;base64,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));
+  background-size: cover;
+  top: 66px;
+  left: -1px;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+idcs-page-header .idcs-page-header-title {
+  color: #FFFFFF;
+  font-weight: 100;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap; 
+}
+idcs-page-header idcs-page-header-graphic-and-title-max-width {
+  max-width: 400px;
+}
+idcs-page-header .idcs-page-header-detail .oj-button {
+  margin-left: 20px;
+}
+
+idcs-page-header .oj-button-jqui.oj-default.oj-button-full-chrome,
+idcs-page-header .oj-button-jqui.oj-focus-only.oj-button-full-chrome,
+idcs-page-header .oj-button.oj-default.oj-button-full-chrome .oj-button-button,
+idcs-page-header .oj-button.oj-focus-only.oj-button-full-chrome .oj-button-button {
+  background-color: white;
+  background-image: none;
+  border-color: transparent;
+  color: black;
+}
+idcs-page-header .oj-button.oj-default.oj-button-full-chrome .oj-button-icon,
+idcs-page-header .oj-button.oj-focus-only.oj-button-full-chrome .oj-button-icon {
+  color: #878c90;
+}
+idcs-page-header .oj-button-jqui.oj-hover.oj-button-full-chrome:not(.oj-active),
+idcs-page-header .oj-button.oj-hover.oj-button-full-chrome:not(.oj-active) .oj-button-button {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-color: transparent;
+  color: black;
+}
+idcs-page-header .oj-button.oj-hover.oj-button-full-chrome:not(.oj-active) .oj-button-icon {
+  color: #878c90;
+}
+idcs-page-header .oj-button-jqui.oj-active.oj-button-full-chrome,
+idcs-page-header .oj-button.oj-active.oj-button-full-chrome .oj-button-button {
+  background-color: white;
+  border-color: transparent;
+  color: black;
+}
+idcs-page-header .oj-button.oj-active.oj-button-full-chrome .oj-button-icon {
+  color: #878c90;
+}
+idcs-page-header .oj-button-jqui.oj-selected.oj-button-full-chrome:not(.oj-disabled),
+idcs-page-header .oj-button.oj-selected.oj-button-full-chrome:not(.oj-disabled) .oj-button-button {
+  background-color: white;
+  border-color: transparent;
+  color: black;
+}
+idcs-page-header .oj-button-jqui.oj-selected.oj-hover.oj-button-full-chrome:not(.oj-disabled),
+idcs-page-header .oj-button.oj-selected.oj-hover.oj-button-full-chrome:not(.oj-disabled) .oj-button-button {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-color: transparent;
+  color: black;
+}
+idcs-page-header .oj-button.oj-selected.oj-button-full-chrome:not(.oj-disabled) .oj-button-icon {
+  color: #878c90;
+}
+idcs-page-header .oj-button.oj-selected.oj-hover.oj-button-full-chrome:not(.oj-disabled) .oj-button-icon {
+  color: #878c90;
+}
+idcs-page-header .oj-button-jqui.oj-disabled.oj-button-full-chrome,
+idcs-page-header .oj-button.oj-disabled.oj-button-full-chrome .oj-button-button {
+  background-color: white;
+  border-color: transparent;
+  color: black;
+  opacity: 0.5;
+}
+idcs-page-header .oj-button.oj-disabled.oj-button-full-chrome .oj-button-icon {
+  color: #878c90;
+}
+idcs-page-header .oj-button-jqui.oj-disabled.oj-selected.oj-button-full-chrome,
+idcs-page-header .oj-button.oj-disabled.oj-selected.oj-button-full-chrome .oj-button-button {
+  color: black;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-color: transparent;
+}
+idcs-page-header .oj-button.oj-disabled.oj-selected.oj-button-full-chrome .oj-button-icon {
+  color: #878c90;
+}
+idcs-page-header .oj-button-jqui.oj-default.oj-button-half-chrome, idcs-page-header .oj-button-jqui.oj-focus-only.oj-button-half-chrome,
+idcs-page-header .oj-button.oj-default.oj-button-half-chrome .oj-button-button,
+idcs-page-header .oj-button.oj-focus-only.oj-button-half-chrome .oj-button-button {
+  color: white;
+}
+idcs-page-header .oj-button-jqui.oj-hover.oj-button-half-chrome:not(.oj-active):not(.oj-selected),
+idcs-page-header .oj-button.oj-hover.oj-button-half-chrome:not(.oj-active):not(.oj-selected) .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-color: transparent;
+}
+idcs-page-header .oj-button-jqui.oj-active.oj-button-half-chrome,
+idcs-page-header .oj-button.oj-active.oj-button-half-chrome .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-color: transparent;
+}
+idcs-page-header .oj-button-jqui.oj-selected.oj-button-half-chrome:not(.oj-disabled),
+idcs-page-header .oj-button.oj-selected.oj-button-half-chrome:not(.oj-disabled) .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-color: transparent;
+}
+idcs-page-header .oj-button-jqui.oj-selected.oj-hover.oj-button-half-chrome:not(.oj-disabled),
+idcs-page-header .oj-button.oj-selected.oj-hover.oj-button-half-chrome:not(.oj-disabled) .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-color: transparent;
+}
+idcs-page-header .oj-button-jqui.oj-disabled.oj-button-half-chrome:not(.oj-selected),
+idcs-page-header .oj-button.oj-disabled.oj-button-half-chrome:not(.oj-selected) .oj-button-button {
+  color: white;
+  opacity: 0.5;
+}
+idcs-page-header .oj-button-jqui.oj-disabled.oj-selected.oj-button-half-chrome,
+idcs-page-header .oj-button.oj-disabled.oj-selected.oj-button-half-chrome .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-color: transparent;
+}
+idcs-page-header .oj-button.oj-default.oj-button-half-chrome .oj-button-icon,
+idcs-page-header .oj-button.oj-focus-only.oj-button-half-chrome .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-hover.oj-button-half-chrome:not(.oj-active):not(.oj-selected) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-active.oj-button-half-chrome .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-selected.oj-button-half-chrome:not(.oj-disabled) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-selected.oj-hover.oj-button-half-chrome:not(.oj-disabled) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-disabled.oj-button-half-chrome:not(.oj-selected) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-disabled.oj-selected.oj-button-half-chrome .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button-jqui.oj-default.oj-button-outlined-chrome,
+idcs-page-header .oj-button-jqui.oj-focus-only.oj-button-outlined-chrome,
+idcs-page-header .oj-button.oj-default.oj-button-outlined-chrome .oj-button-button,
+idcs-page-header .oj-button.oj-focus-only.oj-button-outlined-chrome .oj-button-button {
+  color: white;
+  border-color: white;
+}
+idcs-page-header .oj-button-jqui.oj-hover.oj-button-outlined-chrome:not(.oj-active):not(.oj-selected),
+idcs-page-header .oj-button.oj-hover.oj-button-outlined-chrome:not(.oj-active):not(.oj-selected) .oj-button-button {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: white;
+}
+idcs-page-header .oj-button-jqui.oj-active.oj-button-outlined-chrome,
+idcs-page-header .oj-button.oj-active.oj-button-outlined-chrome .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-color: white;
+}
+idcs-page-header .oj-button-jqui.oj-selected.oj-button-outlined-chrome:not(.oj-disabled),
+idcs-page-header .oj-button.oj-selected.oj-button-outlined-chrome:not(.oj-disabled) .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-color: white;
+}
+idcs-page-header .oj-button-jqui.oj-selected.oj-hover.oj-button-outlined-chrome:not(.oj-disabled),
+idcs-page-header .oj-button.oj-selected.oj-hover.oj-button-outlined-chrome:not(.oj-disabled) .oj-button-button {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: white;
+}
+idcs-page-header .oj-button-jqui.oj-disabled.oj-button-outlined-chrome:not(.oj-selected),
+idcs-page-header .oj-button.oj-disabled.oj-button-outlined-chrome:not(.oj-selected) .oj-button-button {
+  color: white;
+  opacity: 0.5;
+  border-color: white;
+}
+idcs-page-header .oj-button-jqui.oj-disabled.oj-selected.oj-button-outlined-chrome,
+idcs-page-header .oj-button.oj-disabled.oj-selected.oj-button-outlined-chrome .oj-button-button {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-color: white;
+}
+idcs-page-header .oj-button.oj-default.oj-button-outlined-chrome .oj-button-icon,
+idcs-page-header .oj-button.oj-focus-only.oj-button-outlined-chrome .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-hover.oj-button-outlined-chrome:not(.oj-active):not(.oj-selected) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-active.oj-button-outlined-chrome .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-selected.oj-button-outlined-chrome:not(.oj-disabled) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-selected.oj-hover.oj-button-outlined-chrome:not(.oj-disabled) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-disabled.oj-button-outlined-chrome:not(.oj-selected) .oj-button-icon {
+  color: white;
+}
+idcs-page-header .oj-button.oj-disabled.oj-selected.oj-button-outlined-chrome .oj-button-icon {
+  color: white;
+}
+idcs-search-page-header .idcs-search-page-header-search-input {
+  text-align: right;
+  margin-top: 5px;
+  min-width: 100%;
+}
+idcs-search-page-header .idcs-search-page-header-search-box {
+  margin-right: -15px;
+  min-width: 50%;
+}
+idcs-search-page-header .oj-combobox {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 33em;
+  min-width: 33em;
+  width: 100%;
+  font-size: 1rem;
+}idcs-selected-items:not(.oj-complete) {
+  visibility: hidden;
+}
+idcs-selected-items .idcs-selected-items-wrapper {
+  padding: 10px;
+  background-color: #F1F1F1;
+}
+idcs-spinning-wheel .idcs-spinning-wheel {
+  
+  z-index: 2000;
+  position: fixed;
+  background-image: url('commonModule/component/control/idcsSpinningWheel/asset/idcs-spinning-wheel.gif');
+  height: 32px;
+  width: 32px;
+  left:50%;
+  top:50%;
+  display: inline;
+  margin-top: -16px;
+  margin-left: -16px;
+}
+idcs-spinning-wheel .idcs-spinning-wheel-background {
+  
+  z-index: 2000;
+  
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+idcs-toolbar:not(.oj-complete) {
+  visibility: hidden;
+}
+idcs-toolbar {
+  display: block;
+}
+idcs-toolbar .idcs-toolbar-container {
+  background-color: #EBEDEE;
+}
+idcs-toolbar .idcs-toolbar-select-all {
+  display: inline-block;
+}
+idcs-toolbar .idcs-toolbar-select-all input {
+  margin-right: 5px;
+}
+idcs-toolbar .idcs-toolbar-view-switcher-align {
+  margin-left: 5px;
+  float: right;
+}oj-idaas-branding-bar:not(.oj-complete) {
+  visibility: hidden;
+}
+oj-idaas-branding-bar opaas-branding .opaas-branding__logo {
+  max-height: 64px;
+}
+.opaas-user__menu li.oj-disabled a {
+  height: 72px;
+}
+oj-idaas-image-picker:not(.oj-complete) {
+  visibility: hidden;
+}
+oj-idaas-image-picker oj-file-picker oj-button {
+  margin-bottom: 0 !important;
+}
+.oj-idaas-signin-message-wrapper {
+  min-height: 2.28571rem;
+  border-top: 1px solid #CED4DA;
+  border-bottom: 1px solid #CED4DA;
+  margin-bottom: 32px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+.oj-idaas-signin-message-wrapper-warning-background {
+  background-color: #FEF9F6;
+}
+.oj-idaas-signin-message-wrapper-error-background {
+  background-color: #FEF7F6;
+}
+.oj-idaas-signin-message-wrapper-success-background {
+  background-color: #f7fded;
+}
+.oj-idaas-signin-message-content {
+  color: #4A4A4A;
+}
+.oj-idaas-signin-message-close-button {
+  font-size: 0.75rem;
+  color: #4A4A4A;
+}
+@media all and (max-width: 650px) {
+  .oj-idaas-signin-message-wrapper {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+}oj-idaas-test-connection-message:not(.oj-complete) {
+  visibility: hidden;
+}
+.idcs-common-messages-bar {
+  min-height: 36px;
+  margin: 0px auto;
+}
+.idcs-common-messages-content {
+  overflow: hidden;
+  width: 100%;
+  font-size: 1rem;
+  color: #333333;
+}
+.idcs-common-messages-details-dialog {
+  min-width: 400px;
+  min-height: 150px;
+  width: 500px;
+  height: 500px;
+}
+.idcs-common-messages-content .idcs-common-messages-close {
+  opacity: 0.7;
+  color: #333333;
+}
+.idcs-common-messages-transparent {
+    box-shadow: 0px 1px 3px 2px #E6E6E6;
+}
+.idcs-common-messages-warning {
+  background-color: #FEF7DE;
+  border-bottom: 1px solid #FBE28D;
+}
+.idcs-common-messages-error {
+  background-color: #F6DCD6;
+  border-bottom: 1px solid #F6B2A3;
+}
+.idcs-common-messages-confirmation {
+  background-color: #E5F6EA;
+  border-bottom: 1px solid #B3E0C0;
+}
+.idcs-common-messages-info {
+  background-color: #EAF5FB;
+  border-bottom: 1px solid #92BED9;
+}
+.idcs-common-messages-detail-message {
+  border: 0;
+}
+.idcs-common-messages-summary {
+  overflow-wrap: break-word;
+}
+.idcs-common-messages-detail {
+  font-weight: normal;
+  overflow-wrap: break-word;
+}
+.idcs-common-messages-list-item-padding {
+  padding: 15px;
+}
+.idcs-common-messages-remove-bullets {
+  list-style-type: none;
+  padding-left: 0;
+}
+idcs-dialog:not(.oj-complete) {
+  visibility: hidden;
+}
+.idcs-dialog-md {
+  width: 600px;
+  max-height: 80vh;
+}
+.idcs-dialog-lg {
+  width: 800px;
+  max-height: 80vh;
+}
+.idcs-dialog-xl {
+  width: 85vw;
+  max-height: 80vh;
+}
+.idcs-dialog-adhoc {
+  width: 460px;
+  top: 50px;
+}
+.idcs-dialog .oj-dialog-footer .oj-button {
+  margin-left: 10px;
+}
+.idcs-dialog-md .oj-dialog-content,
+.idcs-dialog-lg .oj-dialog-content,
+.idcs-dialog-xl .oj-dialog-content {
+  max-height: calc(80vh - 122px);
+}
+.oj-idaas-app-management-allowed-values-picker-dialog-table {
+  width: 100%;
+}
+.oj-idaas-app-management-allowed-values-picker-dialog-table-name-column {
+  width: 80%;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+idcs-dynamic-form .idcs-dynamic-form-field-width {
+  width: 252px;
+  margin-top: 7px;
+}
+idcs-dynamic-form .idcs-dynamic-form-widget {
+  padding-left: 4px;
+}
+idcs-dynamic-form .idcs-dynamic-form-add-button {
+  padding-left: 5px;
+  position: absolute;
+}
+idcs-dynamic-form .idcs-dynamic-form-dynamic-allowed-values-template-margin {
+  margin-bottom: 30px;
+}
+idcs-dynamic-form .idcs-dynamic-form-component-border {
+  border: 1px solid #d3d3d3;
+  min-height: 33px;
+}
+idcs-dynamic-form .idcs-dynamic-form-selected-allowed-values-name-column {
+  width: 80%;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+idcs-dynamic-form .idcs-dynamic-form-selected-allowed-values-table-margin {
+  margin-top: 40px;
+}
+idcs-dynamic-form .idcs-dynamic-form-field-label-alignment {
+  align-items: center;
+}
+idcs-dynamic-form .idcs-dynamic-form-field-read-only-value {
+  padding-left: 10px;
+}
+oj-idaas-multi-value-input-text:not(.oj-complete) {
+  visibility: hidden;
+}
+.oj-idaas-multi-value-input-text-content-margin {
+  margin: 0 20px;
+}
+.oj-idaas-multi-value-input-text-max-width {
+  max-width: 100%;
+}
+oj-idaas-dynamic-form:not(.oj-complete) {
+  visibility: hidden;
+}
+idcs-landing-page-shell .idcs-landing-page-shell-content {
+  height: 100%;
+}
+idcs-page-shell .idcs-page-shell-content.redwood {
+  background-color: #f1efed;
+  font-family: 'Oracle Sans';
+}
+idcs-page-shell .idcs-page-shell-content-padding {
+  padding: 20px;
+}
+idcs-page-shell .idcs-page-shell-content .oj-tabs {
+  margin-top: 10px;
+}
+idcs-picker-dialog-shell .idcs-picker-dialog-shell-content {
+  height: 100%;
+}
+idcs-section section.idcs-section {
+  box-sizing: border-box;
+}
+idcs-section section.idcs-section > header {
+  border-bottom: 1px solid #D6DFE6;
+}
+idcs-section section.idcs-section.idcs-section-no-border > header {
+  border-bottom: none;
+}
+idcs-section section.idcs-section > header > h2 {
+  display: inline-block;
+  width: 65%;
+}
+idcs-section section.idcs-section > header > div.idcs-section-action-controls {
+  display: inline-block;
+  text-align: right;
+  width: 34%;
+  height: 100%;
+  padding-bottom: 3px;
+}
+idcs-section section.idcs-section > header > div.idcs-section-action-controls-full-width {
+  width: 100%;
+}
+idcs-section section.idcs-section > p.idcs-section-description {
+  margin: 7px 0;
+}
+idcs-section section.idcs-section > div.idcs-section-content {
+  margin: 21px 0 5px 0;
+}
+idcs-web-app-shell:not(.oj-complete){
+  visibility: hidden;
+}
+idcs-web-app-shell .idcs-web-app-shell-content {
+  padding: 0;
+  
+  position: relative;
+}
+idcs-web-app-shell .idcs-web-app-shell-content.redwood {
+  background-color: #f1efed;
+}
+idcs-web-app-shell .idcs-web-app-shell-navigation {
+  background-color: #313334;
+  width: 305px;
+  max-width: 305px;
+}
+idcs-web-app-shell .idcs-web-app-shell-with-navigation {
+  width: calc(100% - 305px);
+}
+@font-face{
+  font-display:fallback;
+  font-family:"Oracle Sans";
+  src:url("commonModule/asset/OracleSansVF.woff2") format("woff2");
+}
+.oj-consent-page-shell-rw {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 78vh;
+  font-family: "Oracle Sans";
+}
+.oj-consent-page-shell-wrapper-rw {
+  margin: 20px 0;
+  width: 584px;
+  min-height: 400px;
+  padding: 50px 0;
+}
+.oj-consent-page-shell-wrapper-background-rw {
+  background-color: #FFFFFF;
+  background-color: var(--alloy-bgLightest, #FFFFFF);
+  box-shadow: 0 8px 20px 0 rgba(0,0,0,0.1);
+  border: 1px solid #CED4DA;
+  border: 1px solid var(--alloy-bgDarkest, #CED4DA);
+  border-radius: 4px;
+}
+.oj-consent-page-wrapper-default-branding-rw {
+  position: relative;
+}
+.oj-consent-page-wrapper-default-branding-rw:before {
+  content:'';
+  position: absolute;
+  width: calc(100% + 2px);
+  height: 8px;
+  background: url(data:image/png;base64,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);
+  background: var(--alloy-chBgBase, url(data:image/png;base64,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));
+  background-size: cover;
+  top: -1px;
+  left: -1px;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+.oj-consent-page-shell-padding-left-rw {
+  padding-left: 50px;
+}
+.oj-consent-page-shell-padding-right-rw {
+  padding-right: 50px;
+}
+.headerclass-consent {
+  width: 100%;
+  background-color: #3A3632;
+  background-color: var(--alloy-chBgBase, #3A3632);
+  color: #FCFBFA;
+  color: var(--alloy-chFgBase, #FCFBFA);
+  padding: 15px 20px 0 46px;
+  height: 40px;
+  font-size: 18px;
+  line-height: 30px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.3);  
+}
+@media all and (max-width: 650px) {
+  .oj-consent-page-shell-rw {
+    align-items: flex-start;
+  }
+  .oj-consent-page-shell-wrapper-rw {
+    margin: 0 0;
+    width: 100vw;
+    padding: 50px 0px;
+  }
+  .oj-consent-page-shell-padding-left-rw {
+    padding-left: 17px;
+  }
+  .oj-consent-page-shell-padding-right-rw {
+    padding-right: 17px;
+  }
+}
+.consent-page-create-account-button {
+  background-color: #312d2a;
+  background-color: var(--alloy-primaryBase, #312d2a);
+  background-image: none;
+  border-color: transparent;
+  color: #fff;
+  text-shadow: none;
+}
+.consent-page-cancel-button {
+  background-color: #FFFFFF;
+  color: #161513;
+  border-radius: 4px;
+  border-color: #161513;
+  cursor: pointer;
+}
+.oj-subscription-opt-out {
+  color: #161513;
+  font-size: 12px;
+  margin-bottom: 6px;
+}oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-section {
+    --rw-create-account-text-color: #3F3A36;
+    --rw-create-account-btn-on-hover-color: #F1F0EB;
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-section-title {
+	font-size: 24px;
+	font-weight: 600;
+	margin: 0 0 20px;
+	padding: 0;
+	text-align: center;
+ }
+ oj-idaas-customer-signin-create-account-section .oj-idaas-employee-signin-app-shell-redwood-container .oj-idaas-customer-signin-create-account-btn.oj-button-primary button {
+	background-color: var(--rw-brand-white);
+	height: 52px;
+	font-size: 18px;
+	font-weight: 600;
+	border-radius: 5px;
+	width: 100%;
+	transition: background-color 0.3s linear;
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-employee-signin-app-shell-redwood-container .oj-idaas-customer-signin-create-account-btn button:hover {
+	background-color: var(--rw-success-dark);
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-btn,
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-btn:active {
+	font-size: 18px;
+    background: transparent;
+    color: var(--rw-create-account-text-color);
+    padding: 10px 16px;
+    border: 1px solid var(--rw-create-account-text-color);
+    border-radius: 5px;
+    font-weight: 600;
+    margin: 1px 0;
+    width: auto;
+    display: block;
+    text-align: center;
+    transition: background .2s linear,color .3s linear;
+    outline: 0;
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-btn:hover {
+	text-decoration: none;
+    background: var(--rw-create-account-btn-on-hover-color);
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-btn:focus {
+    outline: 0;
+    margin: 0;
+    border-width: 2px;
+    text-decoration: none;
+    border-color: var(--rw-success);
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-section-footer {
+	width: 100%;
+    text-align: center;
+    font-size: 12px;
+    margin: 20px 0 0 0;
+	padding: 0;
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-section-footer li {
+	display: inline-block;
+    position: relative;
+    padding: 3px 0 0 8px;
+    margin: 0 0 0 6px;
+    color: var(--rw-create-account-text-color);
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-section-footer li::before {
+	content: "|";
+    position: absolute;
+    left: 0;
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-section-footer li:first-child:before {
+	content: "";
+}
+oj-idaas-customer-signin-create-account-section .oj-idaas-customer-signin-create-account-section-footer a {
+	color: var(--rw-brand-red);
+    text-decoration: none;
+}.oj-idaas-employee-signin-terms-redwood-text {
+	margin: 0;
+	font-size: 10px;
+	line-height: 1.6;
+}
+.oj-idaas-employee-signin-terms-redwood-text a {
+	color: var(--rw-brand-red)!important;
+}.oj-idaas-employee-signin-app-shell-redwood-container {
+  --rw-primary: #3C3B3B;
+  --rw-success: #759A6C;
+  --rw-error: #C54A39;
+  --rw-success-dark: #588757;
+  --rw-brand-white: #FFFFFF;
+  --rw-brand-black: #000000;
+  --rw-brand-red: #bb501c;
+  --rw-brand-neutral: #FBFAF9;
+  --rw-brand-neutral-dark: #ebebeb;
+  --rw-link-color: #0572CE;
+  --rw-input-label-color: #717171;
+  --rw-input-border-color: #C4C4C4;
+  --rw-primary-font: "Oracle Sans";
+}
+@font-face {
+  font-display: fallback;
+  font-family: "Oracle Sans";
+  src: url("commonModule/asset/OracleSansVF.woff2") format("woff2");
+}
+.oj-idaas-employee-signin-app-shell-redwood-container {
+  font-family: var(--rw-primary-font) !important;
+  align-items: center;
+  background: var(--rw-brand-neutral) url("commonModule/component/layout/ojIdaasEmployeeSigninAppShellRedwood/asset/redwood-theme-bg.jpeg") no-repeat fixed center;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px 0px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-login-card {
+  padding: 30px;
+  background-color: var(--rw-brand-neutral);
+  border-radius: 5px;
+  margin: 0 15px;
+  width: 460px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-login-card-top {
+  min-height: 385px;
+  position: relative;
+  height: auto;
+  margin-bottom: 25px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-login-card-title {
+  font-size: 30px;
+  font-weight: 600;
+  margin: 0 0 20px;
+  padding: 0;
+  text-align: center;
+}
+.oj-idaas-employee-signin-app-shell-redwood-login-card-content {
+  margin-bottom: 30px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-button-grid-wrapper {
+  grid-gap: 20px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-label {
+  color: var(--rw-input-label-color);
+}
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper {
+  position: absolute;
+  bottom: 30px;
+  width: auto;
+  height: auto;
+  left: 30px;
+  margin-bottom: 0;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-inputtext-input,
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-inputpassword-input {
+  border: 1px solid var(--rw-input-border-color);
+  border-radius: 0;
+  height: 32px;
+  margin: 3px 0 10px 0;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-inputtext-input:focus,
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-inputpassword-input:focus {
+  border-color: var(--rw-primary) !important;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-inputtext-input:disabled,
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-inputpassword-input:disabled {
+  border-color: var(--rw-input-border-color) !important;
+}
+.oj-idaas-employee-signin-app-shell-redwood-button-grid-wrapper .idcs-signin-common-signin-button {
+  margin: 0px;
+  height: 32px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-button-grid-wrapper .idcs-signin-common-signin-button .oj-button-button {
+  background-color: var(--rw-brand-white) !important;
+  color: var(--rw-brand-black) !important;
+  border-color: var(--rw-brand-black) !important;
+  border-width: 0.5px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-button-primary .oj-button-button {
+  background-color: var(--rw-success) !important;
+  color: var(--rw-brand-white) !important;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 500 !important;
+  cursor: pointer;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-button-primary .oj-button-button:not(:disabled):hover {
+  background-color: var(--rw-success-dark) !important;
+  background-image: none !important;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-label-group label {
+  color: var(--rw-input-label-color);
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .idcs-signin-section-description {
+  margin: 0px 0px 15px 0;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-idaas-signin-message-wrapper-error-background {
+  border: 1px solid var(--rw-error);
+  text-align: center;
+  margin-bottom: 10px;
+  padding: 5px 10px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-idaas-signin-message-wrapper-error-background .oj-idaas-signin-message-content {
+  color: var(--rw-error);
+}
+.oj-idaas-employee-signin-app-shell-redwood-container .oj-idaas-signin-message-wrapper-error-background .idcs-icon.idcs-text-danger {
+  display: none;
+}
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper a.idcs-signin-link-button,
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper.oj-button-primary button.oj-button-button {
+  background-color: transparent!important;
+  border: none;
+  color: var(--rw-link-color)!important;
+  text-decoration: underline;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  padding-left: 15px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper a.idcs-signin-link-button::before,
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper.oj-button-primary button.oj-button-button::before {
+  content: '';
+  border-right: 1px solid var(--rw-brand-black);
+  border-bottom: 1px solid var(--rw-brand-black);
+  width: 6px;
+  height: 6px;
+  transform: rotate(134deg);
+  display: inline-block;
+  position: absolute;
+  left: 2px;
+  bottom: 3px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper a.idcs-signin-link-button:hover,
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper.oj-button-primary button.oj-button-button:not(:disabled):hover {
+  color: var(--rw-link-color)!important;
+  background-color: transparent!important;
+}
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper button.oj-button-button .oj-button-label{
+  justify-content: left;
+}
+.oj-idaas-employee-signin-app-shell-redwood-cancel-link-bottom-wrapper button.oj-button-button .oj-button-text{
+  padding: 0;
+}
+.oj-idaas-employee-signin-app-shell-redwood-button-grid-wrapper .idcs-signin-common-signin-button .idcs-icon {
+  color: var(--rw-brand-black) !important;
+  font-size: 20px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-login-card-body .oj-margin-top {
+  padding-top: 0;
+  margin-top: 5px;
+}
+.oj-idaas-employee-signin-app-shell-redwood-login-card-body .idcs-signin-link-padding {
+  margin: 10px 0;
+}
+@media screen and (max-width: 760px) {
+  .oj-idaas-employee-signin-app-shell-redwood-button-grid-wrapper {
+    display: flex;
+  }
+}
+@media screen and (max-width: 576px) {
+  .oj-idaas-employee-signin-app-shell-redwood-login-card {
+    width: auto;
+  }
+}oj-idaas-signin-section-rw .oj-idaas-signin-section-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+oj-idaas-signin-section-rw h1.oj-idaas-signin-section-header-text-container {
+  text-align: center;
+  font-weight: 500;
+  color: #000000;
+  font-size: 1rem;
+  margin: 0;
+  padding: 12px 0 0 0;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-login-text-container {
+  text-align: center;
+  color: #4A4A4A;
+  padding-top: 12px;
+  line-height: 1.5;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-info-label {
+  font-size: 16px;
+  color: #767676;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-info-value {
+  word-break: break-word;
+  font-size: 18px;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-info-container {
+  padding-top: 14px;
+  justify-content: space-between;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-help-icon-style {
+  position: relative;
+  top: 2px;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-help-link-style {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-help-keyboard-tooltip {
+  display: none;
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-left: 8px;
+  white-space: nowrap;
+  background: #4A4A4A;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 2px;
+  font-size: 12px;
+  line-height: 1.2;
+  z-index: 1000;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-help-link-style:focus .oj-idaas-signin-section-domain-help-keyboard-tooltip,
+oj-idaas-signin-section-rw .oj-idaas-signin-section-domain-help-link-style:focus-visible .oj-idaas-signin-section-domain-help-keyboard-tooltip {
+  display: inline-block;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-switch-tenant-style {
+ margin-left: 7px;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-tenant-name-container {
+  margin-bottom: 10px;
+}
+oj-idaas-signin-section-rw .oj-idaas-signin-section-login-text-container {
+  font-size: 1.28571rem;
+  font-weight: 400;
+}
+.oj-idaas-signin-section-domain-help-popup-content {
+ font-size: 12px;
+}
+.oj-idaas-signin-section-domain-help-popup-style {
+ display: none;
+ width: 200px;
+}
+.idcs-flex-children {
+  display:flex;
+  align-items: baseline;
+}
+.idcs-flex-children a {
+  margin: 0.2em;
+}
+@media (max-width: 480px) {
+  .oj-idaas-signin-section-switch-tenant-style {
+    display:none;
+  }
+} 
+oj-idaas-signin-section .oj-idaas-signin-section-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+oj-idaas-signin-section h1.oj-idaas-signin-section-header-text-container {
+  text-align: center;
+  font-weight: 500;
+  color: #000000;
+  font-size: 1rem;
+  margin: 0;
+  padding: 12px 0 0 0;
+}
+oj-idaas-signin-section .oj-idaas-signin-section-login-text-container {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #4A4A4A;
+  padding-top: 12px;
+  line-height: 16px;
+}
+
+  
+  
+.oj-idaas-signin-app-shell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.oj-idaas-signin-app-shell-background {
+  background-color: #EFF1F4;
+}
+.oj-idaas-signin-app-shell-wrapper {
+  margin: 20px 0;
+  width: 650px;
+  min-height: 400px;
+  padding: 50px 0;
+}
+.oj-idaas-signin-app-shell-wrapper-background {
+  background-color: #FFFFFF;
+  box-shadow: 0 8px 20px 0 rgba(0,0,0,0.1);
+  border: 1px solid #CED4DA;
+  border-radius: 4px;
+}
+.oj-idaas-signin-app-shell-wrapper-default-branding {
+  position: relative;
+}
+.oj-idaas-signin-app-shell-wrapper-default-branding:before {
+  content:'';
+  position: absolute;
+  width: calc(100% + 2px);
+  height: 4px;
+  background: linear-gradient(225deg, #53A0FD 0%, #B4EC51 100%);
+  top: -1px;
+  left: -1px;
+}
+.oj-idaas-signin-app-shell-padding-left {
+  padding-left: 50px;
+}
+.oj-idaas-signin-app-shell-padding-right {
+  padding-right: 50px;
+}
+.oj-idaas-signin-app-shell-branding-logo-wrapper {
+  text-align: center;
+}
+.oj-idaas-signin-app-shell-branding-logo {
+  max-width: 250px;
+  max-height: 50px;
+}
+.oj-idaas-signin-app-shell-content-wrapper {
+  margin-top: 48px;
+}
+.oj-idaas-signin-app-shell-banner-background {
+  height: 80px;
+  margin: 10px -50px 0px;
+}
+.oj-idaas-signin-app-shell-migration-banner-background-image {
+  background-image: url("commonModule/component/layout/ojIdaasSigninAppShell/asset/blue-background-2x-6.png");
+}
+.oj-idaas-signin-app-shell-mfa-policy-banner-background-image {
+  background-image: url("commonModule/component/layout/ojIdaasSigninAppShell/asset/mfa-policy-update-background.png");
+  background-size: cover;
+}
+.oj-idaas-signin-app-shell-banner-image-container {
+  content:'';
+  position: absolute;
+  width: calc(30%);
+  height: 150px;
+  top: 44px;
+  left: 13px;
+}
+.oj-idaas-signin-app-shell-banner-image {
+  height: 145px;
+}
+.oj-idaas-signin-app-shell-mfa-policy-banner-image {
+  height: 110px;
+  margin-left: 50px;
+}
+.oj-idaas-signin-app-shell-learn-more-button-container {
+  margin-right: 50px;
+}
+.oj-idaas-signin-app-shell-learn-more-button {
+  width: 115px;
+  background: #f0cc71;
+  padding: 7px;
+  text-align: center;
+  border: 0px;
+  border-radius: 5px;
+  color: #000000;
+  display: block;
+  cursor: pointer;
+}
+@media all and (max-width: 542px) {
+  .oj-idaas-signin-app-shell-banner-image {
+    display: none;
+  }
+}
+@media all and (max-width: 650px) {
+  .oj-idaas-signin-app-shell {
+    align-items: flex-start;
+  }
+  .oj-idaas-signin-app-shell-wrapper {
+    margin: 0 0;
+    width: 100vw;
+    padding: 50px 0px;
+  }
+  .oj-idaas-signin-app-shell-padding-left {
+    padding-left: 17px;
+  }
+  .oj-idaas-signin-app-shell-padding-right {
+    padding-right: 17px;
+  }
+  .oj-idaas-signin-app-shell-banner-background {
+    margin: 10px -17px;
+  }
+  .oj-idaas-signin-app-shell-learn-more-button-container {
+    margin-right: 20px;
+  }
+}
+.oj-idaas-signin-app-shell-banner-text {
+  color: #FFFFFF;
+}
+.oj-idaas-signin-app-shell-mfa-banner-title-text {
+  margin-top: 24px;
+  padding-bottom: 4px;
+}
+.oj-idaas-signin-app-shell-mfa-banner-content-text {
+  position: relative;
+  bottom: 10px;
+  font-weight: 300;
+  font-size: 0.8em;
+  line-height: 15px;
+  color: #FFFFFF;
+}
+.oj-banners-section {
+  width: 650px;
+}
+.oj-banners-section p {
+  padding: 15px;
+  border-radius: 5px;
+}
+.oj-banners-section .oj-migration-banner { 
+  border: 2px solid #227E9E;
+  background-color: #227e9e40;
+  color: #227E9E;
+}
+.oj-banners-section .oj-migration-banner a{
+  color: #227E9E;
+}
+.oj-banners-section .oj-mfa-policy-update-banner {
+  border: 2px solid #436B1D;
+  background-color: #50822340;
+  color: #436B1D;
+}
+.oj-banners-section .oj-mfa-policy-update-banner a{
+  color: #436B1D;
+}
+.idcs-learn-more-link {
+  color: #F0CC72;
+}
+.ojux-icon {
+  font-family: "ojuxIconFont";
+}
+.ojux-icon-18 {
+  font-size: 18px;
+}
+.ojux-icon-external-link-icon:before {
+  content: "\f24e";
+}
+.ojux-icon-external-link-color:before {
+  color: #F0CC72;
+  position: relative;
+  top: 2px;
+}
+
+@font-face{
+  font-display:fallback;
+  font-family:"Oracle Sans";
+  src:url("commonModule/asset/OracleSansVF.woff2") format("woff2");
+}
+.oj-idaas-signin-app-shell-rw {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 78vh;
+  font-family: "Oracle Sans";
+}
+.oj-idaas-signin-app-shell-custom-rw {
+  padding-top: 40px;
+}
+.oj-idaas-signin-app-shell-wrapper-rw {
+  margin: 20px 0;
+  width: 584px;
+  min-height: 400px;
+  padding: 50px 0;
+}
+.oj-idaas-signin-app-shell-wrapper-background-rw {
+  background-color: #FFFFFF;
+  background-color: var(--alloy-bgLightest, #FFFFFF);
+  box-shadow: 0 8px 20px 0 rgba(0,0,0,0.1);
+  border: 1px solid #CED4DA;
+  border: 1px solid var(--alloy-bgDarkest, #CED4DA);
+  border-radius: 4px;
+}
+.oj-idaas-signin-app-shell-wrapper-default-branding-rw {
+  position: relative;
+}
+.oj-idaas-signin-app-shell-wrapper-default-branding-rw:before {
+  content:'';
+  position: absolute;
+  width: calc(100% + 2px);
+  height: 8px;
+  background: url(data:image/png;base64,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);
+  background: var(--alloy-chBgBase, url(data:image/png;base64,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));
+  background-size: cover;
+  top: -1px;
+  left: -1px;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+.oj-idaas-signin-app-shell-padding-left-rw {
+  padding-left: 50px;
+}
+.oj-idaas-signin-app-shell-padding-right-rw {
+  padding-right: 50px;
+}
+.oj-idaas-signin-app-shell-branding-logo-wrapper-rw {
+  text-align: left;
+}
+.oj-idaas-signin-app-shell-branding-logo-rw {
+  max-width: 250px;
+  max-height: 50px;
+}
+.oj-idaas-signin-app-shell-content-wrapper-rw {
+  margin-top: 24px;
+}
+.headerclass {
+  width: 100%;
+  background-color: #3A3632;
+  background-color: var(--alloy-chBgBase, #3A3632);
+  color: #FCFBFA;
+  color: var(--alloy-chFgBase, #FCFBFA);
+  padding: 15px 20px 0 46px;
+  height: 60px;
+  font-size: 18px;
+  line-height: 30px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.3);  
+}
+.headerText{
+  position: relative;
+  bottom: 6px;
+}
+.headerImage{
+  height: 26px;
+} 
+@media all and (max-width: 650px) {
+  .oj-idaas-signin-app-shell-rw {
+    align-items: flex-start;
+  }
+  .oj-idaas-signin-app-shell-wrapper-rw {
+    margin: 0 0;
+    width: 100vw;
+    padding: 50px 0px;
+  }
+  .oj-idaas-signin-app-shell-padding-left-rw {
+    padding-left: 17px;
+  }
+  .oj-idaas-signin-app-shell-padding-right-rw {
+    padding-right: 17px;
+  }
+}
+.oj-idaas-login-banner{
+  height: 75px;
+  width: 584px;
+  position: relative;
+  top: 22px;
+  z-index: 1;
+}
+.oj-idaas-signin-app-shell-locale-selector-icon {
+  font-size: 1.3em;
+  position: relative;
+  display: inline-block;
+  width: 25px;
+}
+.oj-idaas-signin-app-shell-locale-selector-container {
+  padding-left: 50px;
+  padding-right: 50px;
+  margin-top: 10px;
+}
+.oj-idaas-signin-app-shell-locale-selector-icon::before {
+  content: '\f226';
+  position: absolute;
+  left: 12%;
+  top: 20%;
+}
+#idcs-signin-language-selector .oj-select { 
+  max-width: 340px;
+  font-size: 0.91em;
+}
+.oj-listbox-drop[data-oj-containerid="ojChoiceId_idcs-signin-language-selector"] {
+  min-width: 320px;
+}
+#oj-listbox-results-idcs-signin-language-selector {
+  font-size: 0.91em;
+}
+#idcs-signin-language-selector .oj-select-choice {
+  background-color: transparent;
+  width: 100%;
+  border: none;
+}
+#idcs-signin-language-selector .oj-select-choice .oj-select-chosen {
+  text-align: center;
+}
+.rw-alert-banner--suspicious {
+  --rw-alert-banner-background-color: #FFF5E5;  
+  --rw-alert-banner-title-color: #A05A00;       
+  --rw-alert-banner-body-color: #3B2F0C;        
+  background-color: var(--rw-alert-banner-background-color);
+  color: var(--rw-alert-banner-body-color);
+  border: 1px solid #FFD399;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  font-family: "Oracle Sans", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+  width: 460px;
+}
+.rw-alert-banner--suspicious::before {
+  content: "⚠️";
+  font-size: 16px;
+  margin-right: 8px;
+}
+.rw-alert-banner--suspicious strong {
+  color: var(--rw-alert-banner-title-color);
+  font-weight: 600;
+}
+.oj-idaas-signin-app-shell-new-signin-rw {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-width: 111px;
+}
+.oj-idaas-app-shell-background-new-signin-rw {
+  background-color: #E4E4E4;
+}
+.oj-idaas-signin-app-shell-branding-logo-wrapper-new-signin-rw {
+  text-align: left;
+}
+.oj-idaas-signin-app-shell-wrapper-background-new-signin-rw {
+  background-color: #FBF9F8;
+  box-shadow: 0 8px 20px 0 rgba(0,0,0,0.1);
+  border: 1px solid #CED4DA;
+  border-radius: 12px;
+  opacity: 95%;
+}
+.oj-idaas-signin-app-shell-wrapper-default-branding-new-signin-rw {
+  position: relative;
+}
+.oj-idaas-signin-app-shell-locale-selector-container-new-signin {
+  color: #F5F4F2;
+  border: 1px solid #F5F4F2;
+}
+.oj-idaas-signin-app-shell-locale-selector-container-new-signin #idcs-signin-language-selector {
+  padding: 0px;
+  margin: 0px;
+  width: 175px;
+}
+.alloy-site-footer {
+  min-height: 32px;
+  min-width: 600px;
+  padding: 8px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  
+  border-top: 1px solid var(--alloy-bgDarkest, #BBB);
+  background: var(--alloy-bgDarker, #F3F3F3);
+}
+.alloy-site-footer .alloy-footer-text {
+  color: var(--alloy-fgLight, #3D3C3A);
+  text-align: center;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-family: "Oracle Sans";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+idcs-navigation-drawer:not(.oj-complete) {
+  visibility: hidden;
+}
+idcs-navigation-drawer {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: 100%;
+  transition: max-width 0.5s;
+  transition-property: max-width;
+  transition-duration: 0.5s;
+  transition-timing-function: initial;
+  transition-delay: initial;
+  font-size: 1rem;
+}
+@font-face {
+  font-family: 'Navigator Icon Font';
+  src: url("commonModule/component/navigation/idcsNavigationDrawer/fonts/nav_iconfont.woff") format("woff");
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only {
+  max-width: 82px;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only.oj-offcanvas-open {
+  overflow-x: visible;
+  overflow-y: visible;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-outer-container {
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list {
+  margin-top: 10px;
+  flex: 1 1 auto;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-toolbar {
+  display: none;
+}
+idcs-navigation-drawer.three-tier:not(.drilled-state) .oj-navigationlist-collapsible .oj-navigationlist-expand-icon:before {
+  transform: rotate(90deg);
+}
+html:not([dir="rtl"]) idcs-navigation-drawer.three-tier:not(.drilled-state) .oj-navigationlist-collapsible .oj-navigationlist-collapse-icon:before {
+  transform: rotate(0deg);
+}
+html[dir="rtl"] idcs-navigation-drawer.three-tier:not(.drilled-state) .oj-navigationlist-collapsible .oj-navigationlist-collapse-icon:before {
+  transform: rotate(180deg);
+}
+idcs-navigation-drawer .oj-contrast-marker .idcs-navigation-drawer-navigation-list .oj-navigationlist-item-element.oj-expanded {
+  background-color: #1f2021;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item-element {
+  
+  list-style-image: none;
+}
+idcs-navigation-drawer .oj-contrast-marker .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-selected {
+  background-color: transparent;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-selected a.oj-navigationlist-item-content {
+  font-weight: bold;
+}
+idcs-navigation-drawer .oj-contrast-marker .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-hover,
+idcs-navigation-drawer .oj-contrast-marker .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-hover.oj-selected {
+  background-color: #1f2021;
+}
+idcs-navigation-drawer .oj-navigationlist-item-element.oj-expanded .oj-navigationlist-group-item .idcs-navigation-drawer-navigation-icon,
+idcs-navigation-drawer .oj-navigationlist-item-element.oj-expanded .oj-navigationlist-group-item .oj-navigationlist-item-label {
+  color: #fff;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item .oj-navigationlist-collapse-icon:before {
+  content: "\e606";
+  transform: scale(-1, 1) rotate(90deg);
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item .oj-navigationlist-expand-icon:before {
+  content: "\e606";
+  transform: rotate(-90deg);
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .idcs-navigation-drawer-selection-pill {
+  display: none;
+  position: absolute;
+  width: 3px;
+  height: 1.714rem;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  box-sizing: border-box;
+  top: 0.857rem;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .idcs-navigation-drawer-selection-pill {
+  left: 0.714rem;
+}
+html[dir="rtl"] idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .idcs-navigation-drawer-selection-pill {
+  right: 0.714rem;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-hover .idcs-navigation-drawer-selection-pill {
+  display: inline-block;
+  background-color: #878c90;
+  border: 1px solid #879c90;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-selected .idcs-navigation-drawer-selection-pill {
+  display: inline-block;
+  background-color: #027BBD;
+  border-color: #027BBD;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-group-item.oj-hover .idcs-navigation-drawer-selection-pill {
+  display: none;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .idcs-navigation-drawer-container-node-selectable .oj-navigationlist-group-item.oj-hover .idcs-navigation-drawer-selection-pill {
+  display: inline-block;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer:not(.idcs-navigation-drawer-icon-only) .idcs-navigation-drawer-navigation-list ul > li > ul > li .idcs-navigation-drawer-selection-pill {
+  left: -1.072rem;
+}
+html[dir="rtl"] idcs-navigation-drawer:not(.idcs-navigation-drawer-icon-only) .idcs-navigation-drawer-navigation-list ul > li > ul > li .idcs-navigation-drawer-selection-pill {
+  right: -1.072rem;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .idcs-navigation-drawer-parent-node {
+  display: none;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list .idcs-navigation-drawer-parent-node {
+  display: flex;
+}
+html idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list.oj-navigationlist-vertical:not(.oj-navigationlist-icon-only) .oj-navigationlist-item.idcs-navigation-drawer-parent-node {
+  border-bottom: 1px solid rgba(60, 62, 64, 0.6);
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .oj-navigationlist-item.idcs-navigation-drawer-parent-node .oj-navigationlist-item-label {
+  color: #fff;
+}
+idcs-navigation-drawer .oj-contrast-marker .oj-navigationlist-item.oj-hover a.oj-navigationlist-collapse-icon,
+idcs-navigation-drawer .oj-contrast-marker .oj-navigationlist-item.oj-hover a.oj-navigationlist-expand-icon,
+idcs-navigation-drawer .oj-contrast-marker .oj-navigationlist-item.idcs-navigation-drawer-selected-parent a.oj-navigationlist-collapse-icon,
+idcs-navigation-drawer .oj-contrast-marker .oj-navigationlist-item.idcs-navigation-drawer-selected-parent a.oj-navigationlist-expand-icon,
+idcs-navigation-drawer .oj-contrast-marker .oj-navigationlist-item.idcs-navigation-drawer-selected-parent .oj-navigationlist-item-label,
+idcs-navigation-drawer .oj-navigationlist-item-element.oj-expanded .oj-navigationlist-group-item a.oj-navigationlist-expand-icon {
+  color: #fff;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer .idcs-navigation-drawer-navigation-list.oj-navigationlist-vertical:not(.oj-navigationlist-icon-only) .oj-navigationlist-item-icon {
+  margin-right: 1.4285rem;
+}
+html[dir="rtl"] idcs-navigation-drawer .idcs-navigation-drawer-navigation-list.oj-navigationlist-vertical:not(.oj-navigationlist-icon-only) .oj-navigationlist-item-icon {
+  margin-left: 1.4285rem;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer .oj-navigationlist-collapsible ul.oj-navigationlist-has-icons > .oj-navigationlist-item-element > ul {
+  padding-left: calc(3.429rem + 24px);
+}
+html[dir="rtl"] idcs-navigation-drawer .oj-navigationlist-collapsible ul.oj-navigationlist-has-icons > .oj-navigationlist-item-element > ul {
+  padding-right: calc(3.429rem + 24px);
+}
+html:not([dir="rtl"]) idcs-navigation-drawer .idcs-navigation-drawer-navigation-list.oj-navigationlist-collapsible .oj-navigationlist-item-element > ul .oj-navigationlist-item {
+  padding-left: 0px;
+  margin-left: 0px;
+}
+html[dir="rtl"] idcs-navigation-drawer .idcs-navigation-drawer-navigation-list.oj-navigationlist-collapsible .oj-navigationlist-item-element > ul .oj-navigationlist-item {
+  padding-right: 0px;
+  margin-right: 0px;
+  justify-content: flex-start;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .idcs-navigation-drawer-navigation-icon {
+  display: inline-block;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item .idcs-navigation-drawer-navigation-icon,
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-hover .idcs-navigation-drawer-navigation-icon,
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-selected .idcs-navigation-drawer-navigation-icon {
+  background-color: transparent;
+  background-position: 0px 0px;
+  width: 24px;
+  height: 24px;
+  font-weight: normal;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item .idcs-navigation-drawer-navigation-icon {
+  color: #c0c4c8;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-hover .idcs-navigation-drawer-navigation-icon,
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.oj-selected .idcs-navigation-drawer-navigation-icon,
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list .oj-navigationlist-item.idcs-navigation-drawer-selected-parent .idcs-navigation-drawer-navigation-icon {
+  color: #fff;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list ul > li > a > .oj-navigationlist-item-label {
+  visibility: collapse;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list ul > li > div > a > .oj-navigationlist-item-label {
+  visibility: collapse;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list ul > li > a > .oj-navigationlist-item-label .idcs-navigation-drawer-selection-pill {
+  visibility: visible;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list ul > li > div > a > .oj-navigationlist-item-label .idcs-navigation-drawer-selection-pill {
+  visibility: visible;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list ul > li > ul > li .oj-navigationlist-item-label .idcs-navigation-drawer-selection-pill {
+  top: 0.5rem;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer .idcs-navigation-drawer-navigation-list.oj-navigationlist-vertical:not(.oj-navigationlist-icon-only) .oj-navigationlist-item {
+  padding-left: 2rem;
+  border: 0px;
+}
+html[dir="rtl"] idcs-navigation-drawer .idcs-navigation-drawer-navigation-list.oj-navigationlist-vertical:not(.oj-navigationlist-icon-only) .oj-navigationlist-item {
+  padding-right: 2rem;
+  border: 0px;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer.idcs-navigation-drawer-icon-only .oj-navigationlist-group-item {
+  padding-right: .714rem;
+}
+html[dir="rtl"] idcs-navigation-drawer.idcs-navigation-drawer-icon-only .oj-navigationlist-group-item {
+  padding-left: .714rem;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list.oj-navigationlist-vertical:not(.oj-navigationlist-icon-only) .oj-navigationlist-item {
+  height: 3.429rem;
+  font-size: 1.143rem;
+  position: relative;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list .oj-navigationlist-item-icon {
+  
+  display: inline-block;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list:not(.oj-navigationlist-slider) ul > li > ul > li > a > span.oj-navigationlist-item-label,
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list:not(.oj-navigationlist-slider) ul > li > ul > li > div > a > span.oj-navigationlist-item-label {
+  visibility: visible;
+  padding: 0px 0px 0.428rem 0px;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer.idcs-navigation-drawer-icon-only .oj-navigationlist-collapsible ul.oj-navigationlist-has-icons > .oj-navigationlist-item-element > ul {
+  padding-left: 0px;
+}
+html[dir="rtl"] idcs-navigation-drawer.idcs-navigation-drawer-icon-only .oj-navigationlist-collapsible ul.oj-navigationlist-has-icons > .oj-navigationlist-item-element > ul {
+  padding-right: 0px;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list.oj-navigationlist-collapsible .oj-navigationlist-item-element > ul .oj-navigationlist-item {
+  margin-left: 0.571rem;
+  margin-right: 0.571rem;
+  height: 3.143rem;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list.oj-navigationlist-collapsible .oj-navigationlist-item-element > ul > .oj-navigationlist-item:first-child {
+  margin-top: 0.285rem;
+  margin-bottom: 0.285rem;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list.oj-navigationlist-collapsible .oj-navigationlist-item-element > ul > .oj-navigationlist-item:last-child {
+  margin-bottom: 0.571rem;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list.oj-navigationlist-collapsible .oj-navigationlist-item-element > ul .oj-navigationlist-item {
+  padding-left: 2rem;
+  margin-right: 0px;
+}
+html[dir="rtl"] idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list.oj-navigationlist-collapsible .oj-navigationlist-item-element > ul .oj-navigationlist-item {
+  padding-right: 1.143rem;
+  padding-left: 0px;
+  margin-right: 0.571rem;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-list:not(.oj-navigationlist-slider) li ul {
+  
+  margin-top: 0.286rem;
+  background-color: #1f2021;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list:not(.oj-navigationlist-slider) li ul {
+  position: fixed;
+  margin-top: -3.429rem;
+  z-index: 1000;
+  width: auto;
+}
+html:not([dir="rtl"]) idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list:not(.oj-navigationlist-slider) li ul {
+  left: 82px;
+}
+html[dir="rtl"] idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-navigation-list:not(.oj-navigationlist-slider) li ul {
+  right: 82px;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-expand-collapse {
+  font-family: "Navigator Icon Font";
+  font-size: 16px;
+  background-color: rgba(31, 32, 33, 0.6);
+  color: #fff;
+  border: 0px solid transparent;
+  border-radius: 20px;
+  margin-top: 1.143rem;
+  width: 2.8575rem;
+  height: 2.143rem;
+  padding: 0px;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-expand-collapse:focus {
+  outline: none;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-expand-collapse:before {
+  content: "\e900";
+}
+html:not([dir="rtl"]) idcs-navigation-drawer .idcs-navigation-drawer-expand-collapse {
+  margin-left: 1.4275rem;
+}
+html[dir="rtl"] idcs-navigation-drawer .idcs-navigation-drawer-expand-collapse {
+  margin-right: 1.4275rem;
+}
+idcs-navigation-drawer.idcs-navigation-drawer-icon-only .idcs-navigation-drawer-expand-collapse {
+  color: #878c90;
+}
+idcs-navigation-drawer .idcs-navigation-drawer-navigation-divider {
+  margin: 0 7px;
+  border: 1px solid #979797;
+}
+idcs-tags-add-dialog:not(.oj-complete){
+  visibility: hidden;
+}
+.idcs-tag-close-icon,
+.idcs-tag-close-icon:hover,
+.idcs-tag-close-icon:focus {
+  margin-left: 10px;
+  display: inline-block;
+  color: inherit;
+  text-decoration: none;
+}
+.idcs-tags-add-dialog {
+  min-width: 200px;
+  width: 650px;
+  min-height: 350px;
+  height: 450px;
+}
+idcs-add-tags:not(.oj-complete){
+  visibility: hidden;
+}
+</style><style type="text/css">.LayerStyles_baseStyle__g9p4b90 {
+  position: relative;
+}
+.LayerStyles_tooltipPriorityStyle__g9p4b91 {
+  z-index: 800;
+}
+.LayerStyles_popupPriorityStyle__g9p4b92 {
+  z-index: 1000;
+}
+.LayerStyles_dialogPriorityStyle__g9p4b93 {
+  z-index: 1050;
+}
+.LayerStyles_messagesPriorityStyle__g9p4b94 {
+  z-index: 2000;
+}</style><style type="text/css">oj-idaas-signin-buttonset-one:not(.oj-complete) {
+  visibility: hidden;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper {
+  flex: 0 1 50%;
+  max-width: 50%;
+  width: 50%;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(odd) {
+  padding-right: 10px
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(even) {
+  padding-left: 10px
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-separator {
+  height: 1.5rem;
+  width: 1px;
+  border-left: 1px solid #CED4DA;
+  margin-left: 0.92857rem;
+  margin-right: 0.92857rem;
+}
+@media all and (max-width: 650px) {
+  oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(odd) {
+    padding-right: 0px
+  }
+  oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(even) {
+    padding-left: 0px
+  }
+  oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper {
+    flex: 0 1 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button .oj-button-label {
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-default.oj-button-full-chrome .oj-button-icon,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-active.oj-button-full-chrome .oj-button-icon,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-focus-only.oj-button-full-chrome .oj-button-icon,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-complete.oj-button-full-chrome .oj-button-icon {
+  height: 24px;
+  width: 24px;
+  min-width: 24px;
+  color: #0066CB;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-icon {
+  height: 24px;
+  width: 24px;
+  color: #ffffff;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-disabled.oj-button-full-chrome .oj-button-icon {
+  height: 24px;
+  width: 24px;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-icon {
+  height: 24px;
+  width: 24px;
+  min-width: 24px;
+  color: #ffffff;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button:not(.oj-disabled) .oj-button-text {
+  color: #0066CB;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-text {
+  color: #ffffff;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-text {
+  color: #ffffff;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-default.oj-button-full-chrome .oj-button-button,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-active.oj-button-full-chrome .oj-button-button,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-focus-only.oj-button-full-chrome .oj-button-button,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-complete.oj-button-full-chrome .oj-button-button {
+  border-color: #246FC7;
+  background-color: transparent;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-button {
+  border-color: #006AAF;
+  background-color: #006AAF;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-button {
+  border-color: #246FC7;
+  background-color: #246FC7;
+}
+oj-idaas-signin-buttonset-one:not(.oj-complete) {
+  visibility: hidden;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper {
+  flex: 0 1 50%;
+  max-width: 50%;
+  width: 50%;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(odd) {
+  padding-right: 10px
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(even) {
+  padding-left: 10px
+}
+oj-idaas-signin-buttonset-one-rw .oj-idaas-signin-buttonset-one-button-separator {
+  height: 1.5rem;
+  width: 1px;
+  border-left: 1px solid #CED4DA;
+  margin-left: 0.92857rem;
+  margin-right: 0.92857rem;
+}
+@media all and (max-width: 650px) {
+  oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(odd) {
+    padding-right: 0px
+  }
+  oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper:nth-of-type(even) {
+    padding-left: 0px
+  }
+  oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button-wrapper {
+    flex: 0 1 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button .oj-button-label {
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-default.oj-button-full-chrome .oj-button-icon,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-active.oj-button-full-chrome .oj-button-icon,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-focus-only.oj-button-full-chrome .oj-button-icon,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-complete.oj-button-full-chrome .oj-button-icon {
+  height: 24px;
+  width: 24px;
+  min-width: 24px;
+  color: #161513;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-icon {
+  height: 24px;
+  width: 24px;
+  color: #161513;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-disabled.oj-button-full-chrome .oj-button-icon {
+  height: 24px;
+  width: 24px;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-icon {
+  height: 24px;
+  width: 24px;
+  min-width: 24px;
+  color: #ffffff;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button:not(.oj-disabled) .oj-button-text {
+  color: #312d2a;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-text {
+  color: #161513;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-text {
+  color: #161513;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-default.oj-button-full-chrome .oj-button-button,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-active.oj-button-full-chrome .oj-button-button,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-focus-only.oj-button-full-chrome .oj-button-button,
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-complete.oj-button-full-chrome .oj-button-button {
+  border-color: #161513;
+  background-color: transparent;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-button {
+  border-color: #161513;
+  background-color: #F5F4F2;
+}
+oj-idaas-signin-buttonset-one .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-button {
+  border-color: #246FC7;
+  background-color: #246FC7;
+}oj-idaas-signin-buttonset-one-rw-new-signin:not(.oj-complete) {
+    visibility: hidden;
+  }
+  
+  oj-idaas-signin-buttonset-one-rw-new-signin .oj-idaas-signin-buttonset-one-button-wrapper {
+    flex: 0 1 100%;
+    max-width: 100%;
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding: 0;
+  }
+  
+  oj-idaas-signin-buttonset-one-rw-new-signin .oj-idaas-signin-buttonset-one-button.oj-button {
+    border: 1px solid #BCB6B1 !important;
+    border-radius: 4px !important;
+  } 
+  
+  oj-idaas-signin-buttonset-one-rw-new-signin .oj-idaas-signin-buttonset-one-button .oj-button-text {
+    display: flex;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    width: 100%;
+  }
+  
+oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button .oj-button-label {
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-default.oj-button-full-chrome .oj-button-icon,
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-active.oj-button-full-chrome .oj-button-icon,
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-focus-only.oj-button-full-chrome .oj-button-icon,
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-complete.oj-button-full-chrome .oj-button-icon {
+    height: 24px;
+    width: 24px;
+    min-width: 24px;
+    color: #161513;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-icon {
+    height: 24px;
+    width: 24px;
+    color: #161513;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-disabled.oj-button-full-chrome .oj-button-icon {
+    height: 24px;
+    width: 24px;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-icon {
+    height: 24px;
+    width: 24px;
+    min-width: 24px;
+    color: #ffffff;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button:not(.oj-disabled) .oj-button-text {
+    color: #312d2a;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-text {
+    color: #161513;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-text {
+    color: #161513;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-default.oj-button-full-chrome .oj-button-button,
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-active.oj-button-full-chrome .oj-button-button,
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-focus-only.oj-button-full-chrome .oj-button-button,
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-complete.oj-button-full-chrome .oj-button-button {
+    border-color: #161513;
+    background-color: transparent;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-hover.oj-button-full-chrome:not(.oj-active):not(.oj-disabled) .oj-button-button {
+    border-color: #161513;
+    background-color: #F5F4F2;
+  }
+  
+  
+  oj-idaas-signin-buttonset-one-new-signin .oj-idaas-signin-buttonset-one-button.oj-button.oj-selected.oj-button-full-chrome .oj-button-button {
+    border-color: #246FC7;
+    background-color: #246FC7;
+  }</style></head>
+  <body>
+    <div id="idcs-app-shell-container">
+      <!--oj-bind-if test='[[isGovNofornRegion]]'--><!--ko if:isGovNofornRegion--><!--/ko--><!--/oj-bind-if-->
+      <!--oj-bind-if test='[[isGovRegion && !isGovNofornRegion]]'--><!--ko if:isGovRegion && !isGovNofornRegion--><!--/ko--><!--/oj-bind-if-->
+      
+      <!--oj-bind-if test='[[isMultiRegionLoginFeatureEnabled && isHomeRegionDown]]'--><!--ko if:isMultiRegionLoginFeatureEnabled && isHomeRegionDown--><!--/ko--><!--/oj-bind-if-->
+
+      <!--oj-bind-if test='[[!isRedwood && !isOracleEmployeeRedwood && !isCustomerRedwood]]'--><!--ko if:!isRedwood && !isOracleEmployeeRedwood && !isCustomerRedwood--><!--/ko--><!--/oj-bind-if-->
+
+      <!--oj-bind-if test='[[isOracleEmployeeRedwood || isCustomerRedwood]]'--><!--ko if:isOracleEmployeeRedwood || isCustomerRedwood--><!--/ko--><!--/oj-bind-if-->
+
+      <!--oj-bind-if test='[[isRedwood]]'--><!--ko if:isRedwood-->
+        <oj-idaas-signin-app-shell-rw data-oj-context="" id="idcs-app-shell" branding-logo="[[brandingLogo]]" custom-branding="[[customBranding]]" background-image="[[brandingBackgroundImage]]" announce-mfa-policy-update="[[isMfaPolicyAnnounced]]" language-options="[[languageOptions]]" class="oj-complete"><div class="oj-idaas-signin-shell-wrapper"> 
+  <!--oj-bind-if test='[[isNewSigninUx && !isHostedPage]]'--><!--ko if:isNewSigninUx && !isHostedPage-->
+    <div class="oj-flex oj-sm-flex-direction-column">
+      <div :id="[[$uniqueId + '-signin-background']]" class="oj-idaas-signin-app-shell-new-signin-rw oj-idaas-app-shell-background-new-signin-rw" id="idcs-app-shell-signin-background">
+        <div class="oj-flex oj-idaas-signin-app-shell-wrapper-rw oj-idaas-signin-app-shell-wrapper-background-new-signin-rw oj-idaas-signin-app-shell-wrapper-default-branding-new-signin-rw" :class="[[ {'oj-idaas-signin-app-shell-wrapper-default-branding-new-signin-rw': !$props.customBranding} ]]">
+          <div class="oj-flex-item oj-sm-12 oj-idaas-signin-app-shell-padding-left-rw oj-idaas-signin-app-shell-padding-right-rw">
+            <div class="oj-flex oj-sm-justify-content-space-between oj-sm-align-items-center">
+              <div class="oj-idaas-signin-app-shell-branding-logo-wrapper-new-signin-rw">
+                <img :id="[[$uniqueId + '-branding-logo']]" class="oj-idaas-signin-app-shell-branding-logo-rw" :src="[[$props.brandingLogo.src]]" :alt="[[$props.brandingLogo.alt]]" id="idcs-app-shell-branding-logo" src="https://idcs-3e00aedb1d334ba2af882e66cd4f529a.identity.oraclecloud.com/ui/v1/public/common/asset/defaultBranding/oracle-desktop-logo.gif" alt="Company Logo for adportspaas">
+              </div>
+  
+              <!--oj-bind-if test='[[showLoginLocaleSelector]]'--><!--ko if:showLoginLocaleSelector-->
+                <div class="oj-idaas-signin-app-shell-locale-selector-container-new-signin">
+                  <oj-select-one id="idcs-signin-language-selector" value="{{preferredLanguage}}" on-value-changed="[[localeChangeHandler]]" readonly="false" options="[[languageList]]" class="oj-select oj-component oj-enabled oj-select-jet oj-form-control oj-text-field oj-complete"><div class="oj-text-field-container" role="presentation">  <div class="oj-select-choice oj-select-accessible-container" tabindex="0" role="combobox" aria-autocomplete="none" aria-expanded="false" id="oj-select-choice-idcs-signin-language-selector" aria-controls="oj-listbox-results-idcs-signin-language-selector" aria-describedby="idcs-signin-language-selector_selected">   <div class="oj-text-field-middle">      <span class="oj-select-chosen" id="idcs-signin-language-selector_selected">English</span>   </div>   <abbr class="oj-select-search-choice-close" role="presentation"></abbr>   <span class="oj-text-field-end">     <a class="oj-select-arrow oj-component-icon oj-clickable-icon-nocontext oj-select-open-icon" role="presentation">     </a>   </span>  </div></div><div class="oj-listbox-drop" role="dialog" data-oj-containerid="idcs-signin-language-selector" style="display: none; touch-action: none;">  <div class="oj-listbox-search-wrapper">    <div class="oj-text-field">      <div class="oj-text-field-container oj-text-field-has-end-slot">        <div class="oj-listbox-search oj-text-field-middle">          <input type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" class="oj-listbox-input oj-text-field-input" title="Search field" role="combobox" aria-expanded="false" aria-autocomplete="list">        </div>        <span class="oj-listbox-spyglass-box oj-text-field-end">          <span class="oj-component-icon oj-clickable-icon-nocontext oj-fwk-icon-magnifier oj-listbox-search-icon" role="presentation"></span>        </span>      </div>    </div>  </div>  <div class="oj-listbox-loader-wrapper"></div>   <ul class="oj-listbox-results" role="listbox" data-oj-context="" id="oj-listbox-results-idcs-signin-language-selector">   </ul></div><div class="oj-helper-hidden-accessible oj-listbox-liveregion" aria-live="polite" id="oj-listbox-live-idcs-signin-language-selector"></div><select data-oj-internal="" tabindex="-1" aria-hidden="true" style="display: none;" class="oj-component-initnode">
+                  </select><div class="oj-user-assistance-inline-container oj-reflow" id="ui-id-1"></div></oj-select-one>
+                </div>
+              <!--/ko--><!--/oj-bind-if-->
+            </div>
+          </div>
+          <div class="oj-flex-item oj-sm-12 oj-idaas-signin-app-shell-content-wrapper-rw">
+            <oj-idaas-signin-message :id="[[$uniqueId + '-message']]" class="oj-complete" id="idcs-app-shell-message"><!--oj-bind-if test='[[message]]'--><!--ko if:message--><!--/ko--><!--/oj-bind-if-->
+<div data-bind="_ojNodeStorage_" class="oj-subtree-hidden" style="display: none;"></div></oj-idaas-signin-message>
+            <div class="oj-idaas-signin-app-shell-padding-left-rw oj-idaas-signin-app-shell-padding-right-rw">
+              <!--ko _ojBindSlot_:{name:'content'}--><div slot="content">
+            <oj-module role="main" config="[[moduleConfig]]" class="oj-complete"><!-- ko ojModule: {"view":config().view, "viewModel":config().viewModel,"cleanupMode":config().cleanupMode,"animation":animation} --><div>
+  <div>
+    <oj-popup id="idcs-signin-gov-ack-popup" class="idcs-gov-ack-popup oj-popup oj-component oj-component-initnode oj-complete" position.my.horizontal="center" position.my.vertical="center" position.at.horizontal="center" position.at.vertical="center" position.of="window" tail="none" modality="modal" aria-hidden="true" tabindex="-1" style="display: none;"><div class="oj-popup-content" role="presentation" data-oj-context="">
+
+        <div class="idcs-gov-ack-popup-content">
+          <div class="oj-flex">
+            <div class="oj-flex-item">
+              <!--oj-bind-text value='[[bundle('signin.gov.govAcknowledgementTitle')]]'--><!--ko text:bundle('signin.gov.govAcknowledgementTitle')-->You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only. By using this IS (which includes any device attached to this IS), you consent to the following conditions:<!--/ko--><!--/oj-bind-text-->
+            </div>
+          </div>
+
+          <div class="oj-flex">
+            <div class="oj-flex-item">
+              <!--oj-bind-text value='[[bundle('signin.gov.govAcknowledgementBullet1')]]'--><!--ko text:bundle('signin.gov.govAcknowledgementBullet1')-->-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.-At any time, the USG may inspect and seize data stored on this IS.<!--/ko--><!--/oj-bind-text-->
+           </div>
+          </div>
+
+          <div class="oj-flex">
+            <div class="oj-flex-item">   
+             <!--oj-bind-text value='[[bundle('signin.gov.govAcknowledgementBullet2')]]'--><!--ko text:bundle('signin.gov.govAcknowledgementBullet2')-->-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.<!--/ko--><!--/oj-bind-text-->
+           </div>
+          </div>
+
+          <div class="oj-flex">
+            <div class="oj-flex-item">
+              <!--oj-bind-text value='[[bundle('signin.gov.govAcknowledgementBullet3')]]'--><!--ko text:bundle('signin.gov.govAcknowledgementBullet3')-->-This IS includes security measures (e.g., authentication and access controls) to protect USG interests-not for your personal benefit or privacy.<!--/ko--><!--/oj-bind-text-->
+            </div>
+          </div>
+
+          <div class="oj-flex">
+            <div class="oj-flex-item">
+              <!--oj-bind-text value='[[bundle('signin.gov.govAcknowledgementBullet4')]]'--><!--ko text:bundle('signin.gov.govAcknowledgementBullet4')-->-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.<!--/ko--><!--/oj-bind-text-->
+            </div>
+          </div>
+
+      </div>
+      <div class="idcs-popup-footer">
+      <oj-button class="oj-button-primary oj-button oj-button-outlined-chrome oj-button-text-only oj-enabled oj-default oj-complete" on-click="[[closeListener]]" style="touch-action: none;"><button aria-labelledby="_oj4|text" class="oj-button-button" style="touch-action: none;"><div class="oj-button-label"><span id="_oj4|text" class="oj-button-text">Acknowledge</span></div></button></oj-button>
+    </div>
+    </div></oj-popup>
+  </div>
+
+  <oj-module config="[[moduleConfig]]" class="oj-complete"><!-- ko ojModule: {"view":config().view, "viewModel":config().viewModel,"cleanupMode":config().cleanupMode,"animation":animation} --><div>
+  <div data-bind="ojModule: {name: idpSigninModule.viewModel, viewName: idpSigninModule.viewName, params: params}"><div data-bind="ojModule: {name: 'signinModule/view/basicSigninForm/viewModel/basic-signin-form.view-model',
+        viewName: 'signinModule/view/basicSigninForm/template/basic-signin-form',
+        params: params}"><!--oj-bind-if test='[[isNewSigninUx]]'--><!--ko if:isNewSigninUx-->
+  <div class="oj-flex">
+    <div class="oj-flex-item oj-sm-12 idcs-title-new-sign-in oj-sm-margin-10x-bottom">
+      <!--oj-bind-text value='[[bundle('signin.generic.signInTitle')]]'--><!--ko text:bundle('signin.generic.signInTitle')-->Sign in<!--/ko--><!--/oj-bind-text-->
+    </div>  
+    <div class="oj-flex-item oj-sm-12">
+      <oj-input-text id="idcs-signin-basic-signin-form-username" data-idcs-placeholder-translation-id="idcs-username-placeholder" label-hint="[[bundle('signin.usernamePlaceholderNewSignin')]]" value="{{username}}" data-idcs-enable-right-click="true" autocomplete="off" spellcheck="false" autofocus="" class="oj-inputtext oj-form-control oj-component oj-text-field oj-has-no-value oj-text-field-label-inside oj-complete oj-focus oj-focus-highlight" labelled-by="idcs-signin-basic-signin-form-username-labelled-by"><div role="presentation" class="oj-text-field-container"><div class="oj-text-field-middle"><oj-label id="idcs-signin-basic-signin-form-username-labelled-by" data-oj-binding-provider="none" data-oj-internal="" for="idcs-signin-basic-signin-form-username" class="oj-inputtext-label oj-label oj-component oj-complete" data-oj-input-id="idcs-signin-basic-signin-form-username|input"><div class="oj-label-group"><label data-oj-internal="" id="idcs-signin-basic-signin-form-username-labelled-by|label" class="oj-component-initnode" for="idcs-signin-basic-signin-form-username|input"><span id="idcs-signin-basic-signin-form-username|hint">Username</span></label></div></oj-label><input data-oj-internal="" autocapitalize="none" autocomplete="off" autofocus="" type="text" class="oj-inputtext-input oj-text-field-input oj-component-initnode" placeholder="" id="idcs-signin-basic-signin-form-username|input"></div></div><div class="oj-user-assistance-inline-container oj-reflow" id="ui-id-2"></div></oj-input-text>
+    </div>
+
+    <!--oj-bind-if test='[[passwordInputVisibility]]'--><!--ko if:passwordInputVisibility-->
+      <div class="oj-flex-item oj-sm-12 idcs-signin-field-label-top-margin idcs-forgot-password-link-margin">
+        <oj-input-password label-hint="[[bundle('signin.password')]]" id="idcs-signin-basic-signin-form-password" data-idcs-placeholder-translation-id="idcs-password-placeholder" class="oj-sm-12 oj-inputpassword oj-form-control oj-component oj-text-field oj-has-no-value oj-text-field-label-inside oj-complete" value="{{password}}" data-idcs-enable-right-click="true" labelled-by="idcs-signin-basic-signin-form-password-labelled-by"><div role="presentation" class="oj-text-field-container"><div class="oj-text-field-middle"><oj-label id="idcs-signin-basic-signin-form-password-labelled-by" data-oj-binding-provider="none" data-oj-internal="" for="idcs-signin-basic-signin-form-password" class="oj-inputpassword-label oj-label oj-component oj-complete" data-oj-input-id="idcs-signin-basic-signin-form-password|input"><div class="oj-label-group"><label data-oj-internal="" id="idcs-signin-basic-signin-form-password-labelled-by|label" class="oj-component-initnode" for="idcs-signin-basic-signin-form-password|input"><span id="idcs-signin-basic-signin-form-password|hint">Password</span></label></div></oj-label><input data-oj-internal="" type="password" class="oj-inputpassword-input oj-text-field-input oj-component-initnode" placeholder="" id="idcs-signin-basic-signin-form-password|input"></div></div><div class="oj-user-assistance-inline-container oj-reflow" id="ui-id-3"></div></oj-input-password>
+      </div>
+      <div class="oj-sm-12 oj-flex oj-sm-flex-items-initial">
+        <a id="idcs-signin-basic-signin-form-forgot-password" class="idcs-signin-basic-signin-form-forgot-link oj-sm-padding-2x-top" :class="[[ {'idcs-signin-disable-link': $params.disableInput} ]]" on-click="[[clickForgotPasswordUrl]]" :tabindex="[[$params.disableInput ? '-1':'0']]" tabindex="0">
+        <!--oj-bind-text value='[[bundle('signin.forgotPassword')]]'--><!--ko text:bundle('signin.forgotPassword')-->Forgot Password?<!--/ko--><!--/oj-bind-text-->
+      </a>
+      </div>
+    <!--/ko--><!--/oj-bind-if-->
+
+    <!--oj-bind-if test='[[keepMeSignedInEnabled() && !isOracleEmployeeRedwood && !isCustomerRedwood && !isOneIdentityEnabled]]'--><!--ko if:keepMeSignedInEnabled() && !isOracleEmployeeRedwood && !isCustomerRedwood && !isOneIdentityEnabled--><!--/ko--><!--/oj-bind-if-->
+
+    <div class="oj-flex oj-sm-12 idcs-signin-section-content-top-margin">
+      <oj-button id="idcs-signin-basic-signin-form-submit" class="oj-button-primary oj-sm-12 idcs-signin-rw-btn idcs-signin-buttons oj-button oj-button-cta-chrome oj-button-text-only oj-enabled oj-complete oj-default" disabled="[[disableSubmitButton]]" chroming="callToAction" on-oj-action="[[submitCredentials]]" style="touch-action: none;"><button aria-labelledby="idcs-signin-basic-signin-form-submit_oj6|text" class="oj-button-button" style="touch-action: none;"><div class="oj-button-label"><span id="idcs-signin-basic-signin-form-submit_oj6|text" class="oj-button-text"><span class=""><!--oj-bind-text value='[[bundle('signin.generic.next')]]'--><!--ko text:bundle('signin.generic.next')-->Next<!--/ko--><!--/oj-bind-text--></span></span></div></button></oj-button>
+    </div>
+
+    <oj-popup :id="idcs-signin-basic-signin-form-kmsi-info-popup" tail="simple" position.my.horizontal="start" position.my.vertical="bottom" position.at.horizontal="end" position.at.vertical="top" class="oj-idaas-kmsi-popup oj-popup oj-component oj-popup-tail-simple oj-component-initnode oj-complete" id="idcs-signin-basic-signin-form-kmsi-info-popup" aria-hidden="true" tabindex="-1" style="display: none;"><div class="oj-popup-content" role="presentation" data-oj-context="">
+      <span class="oj-idaas-kmsi-help-popup-content">
+        <oj-idaas-custom-text value="[[passwordInputVisibility() ? bundle('signin.kmsiTooltip') : bundle('signin.userNameFirstKmsiTooltip')]]" class="oj-complete"><div data-bind="_ojNodeStorage_" class="oj-subtree-hidden" style="display: none;"></div>Select <strong>Keep me signed in</strong>
+       to access the identity domain without entering your credentials.</oj-idaas-custom-text></span>
+    </div><div class="oj-popup-tail oj-popup-tail-simple" role="presentation" id="idcs-signin-basic-signin-form-kmsi-info-popup_tail" style="display: none;"></div></oj-popup>
+  </div>
+<!--/ko--><!--/oj-bind-if-->
+
+<!--oj-bind-if test='[[!isNewSigninUx]]'--><!--ko if:!isNewSigninUx--><!--/ko--><!--/oj-bind-if-->
+
+<form id="idcs-signin-basic-signin-form-post-redirect-form" name="idcs-signin-basic-signin-form-sso-post-redirect-form" method="POST">
+</form>
+</div>
+
+<!--oj-bind-if test='[[!(isMultiRegionLoginFeatureEnabled && isHomeRegionDown())]]'--><!--ko if:!(isMultiRegionLoginFeatureEnabled && isHomeRegionDown())-->
+  <!--oj-bind-if test='[[!isNewSigninUx]]'--><!--ko if:!isNewSigninUx--><!--/ko--><!--/oj-bind-if-->
+  <!--oj-bind-if test='[[isNewSigninUx]]'--><!--ko if:isNewSigninUx-->
+    <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-center idcs-signin-section-content-top-margin">
+      <div class="oj-flex-item">
+        <hr class="idcs-signin-idp-signin-line">
+      </div>
+      <div class="oj-flex-item idcs-signin-idp-signin-line-text-wrapper">
+      <h2 class="idcs-signin-idp-signin-line-text">
+        <!--oj-bind-text value='[[bundle('signin.signinWithRedwoodNewUX')]]'--><!--ko text:bundle('signin.signinWithRedwoodNewUX')-->Or<!--/ko--><!--/oj-bind-text-->
+      </h2>
+      </div>
+      <div class="oj-flex-item">
+        <hr class="idcs-signin-idp-signin-line">
+      </div>
+    </div>
+  <!--/ko--><!--/oj-bind-if-->
+<!--/ko--><!--/oj-bind-if-->
+
+
+  <div class="idcs-signin-field-label-top-margin" data-bind="ojModule: {name: 'signinModule/view/idpSigninForm/viewModel/idp-signin-form.view-model',
+          viewName: 'signinModule/view/idpSigninForm/template/idp-signin-form',
+          params: params}"><!--oj-bind-if test='[[!isNewSigninUx]]'--><!--ko if:!isNewSigninUx--><!--/ko--><!--/oj-bind-if-->
+
+<!--oj-bind-if test='[[isNewSigninUx]]'--><!--ko if:isNewSigninUx-->
+  <div class="oj-flex" id="idcs-signin-idp-signin-form-fa">
+    <!--oj-bind-for-each data='[[optionsRecent]]' as='option'--><!--ko _ojBindForEach_:{data:optionsRecent,as:'option'}-->
+        <div class="oj-flex-item idcs-signin-common-signin-button-wrapper">
+          <oj-button :id="[['idcs-signin-idp-signin-form-idp-button-' + option.data.name]]" :title="[[bundle('signin.signinButtonIDP') + option.data.name]]" class="idcs-signin-common-signin-button oj-sm-12 oj-button oj-button-outlined-chrome oj-button-text-icon-start oj-enabled oj-default oj-complete" on-oj-action="[[companySubmit]]" id="idcs-signin-idp-signin-form-idp-button-ADPSSO" title="Sign in with ADPSSO" style="touch-action: none;"><button aria-labelledby="idcs-signin-idp-signin-form-idp-button-ADPSSO_oj7|text" class="oj-button-button" style="touch-action: none;"><div class="oj-button-label"><span class="oj-button-icon oj-start"><img slot="startIcon" class="idcs-signin-idp-signin-form-idp-icon-small" :src="[[option.data.iconUrl]]" :alt="[[option.data.name]]" src="legacyModule/css/images/idp/external-identity-provider-large-gray-82.png" alt="ADPSSO"></span><span id="idcs-signin-idp-signin-form-idp-button-ADPSSO_oj7|text" class="oj-button-text"><span class="idcs-signin-common-signin-button-separator"> </span>Sign in with ADPSSO</span></div></button></oj-button>
+        </div>
+      <!--/ko--><!--/oj-bind-for-each-->
+    <!--oj-bind-if test='[[options.length > optionsRecent.length]]'--><!--ko if:options.length > optionsRecent.length--><!--/ko--><!--/oj-bind-if-->
+  </div>
+
+<!--/ko--><!--/oj-bind-if-->
+
+<!--oj-bind-if test='[[isNewSigninUx]]'--><!--ko if:isNewSigninUx-->
+  <oj-dialog id="idcs-signin-idp-signin-form-more-options-dialog" initial-visibility="hide" cancel-behavior="icon" class="oj-dialog oj-component oj-component-initnode oj-complete" tabindex="-1" role="dialog" aria-labelledby="ui-id-5" style="display: none;">
+    
+  <div class="oj-dialog-container" data-oj-context=""><div class="oj-dialog-header oj-dialog-header-decoration"><h1 class="oj-dialog-title" id="ui-id-5">&nbsp;</h1></div><div class="oj-dialog-content oj-dialog-default-content"><div class="oj-dialog-body-wrapper"><div class="oj-row oj-dialog-body" slot="body">
+      <oj-list-view id="idcs-signin-idp-signin-form-listview" :aria-label="[[bundle('signin.idpListLabel')]]" data="[[dataSourceIdps]]" selection-mode="none" class="oj-listview oj-listview-container oj-component oj-listview-gridlines-hidden gridline-top-hidden gridline-bottom-hidden oj-complete"><div class="oj-helper-detect-contraction"><div style="width: 200%; height: 200%;"></div></div><div class="oj-helper-detect-expansion"><div></div></div><div tabindex="-1" class="oj-helper-hidden-accessible">&nbsp;</div><ul data-oj-internal="" aria-label="Identity Providers" id="ui-id-4" class="oj-listview-element oj-component-initnode" data-oj-context="" tabindex="0" x-ms-format-detection="none" role="grid" aria-rowcount="1" style="touch-action: none;"><li id="ui-id-6" role="row" class="oj-listview-focused-element oj-listview-item-element oj-listview-item oj-listview-item-layout" aria-rowindex="1"><div role="gridcell" class="oj-listview-cell-element">
+          <oj-list-item-layout>
+            <div class="oj-flex-item idcs-signin-common-signin-button-wrapper">
+              <oj-button :id="[['idcs-signin-idp-signin-form-idp-button-' + item.item.data.name]]" :title="[[bundle('signin.signinButtonIDP') + item.item.data.name]]" class="idcs-signin-common-signin-button oj-sm-12 oj-button oj-button-outlined-chrome oj-button-text-icon-start oj-enabled oj-default oj-complete" on-oj-action="[[companySubmit]]" id="idcs-signin-idp-signin-form-idp-button-ADPSSO" title="Sign in with ADPSSO" style="touch-action: none;"><button aria-labelledby="idcs-signin-idp-signin-form-idp-button-ADPSSO_oj8|text" class="oj-button-button" data-oj-tabmod="0" tabindex="-1" style="touch-action: none;"><div class="oj-button-label"><span class="oj-button-icon oj-start"><img slot="startIcon" class="idcs-signin-idp-signin-form-idp-icon-small" :src="[[item.item.data.iconUrl]]" :alt="[[item.item.data.name]]" src="legacyModule/css/images/idp/external-identity-provider-large-gray-82.png" alt="ADPSSO"></span><span id="idcs-signin-idp-signin-form-idp-button-ADPSSO_oj8|text" class="oj-button-text"><div class="idcs-signin-common-signin-button-separator"> </div>Sign in with ADPSSO</span></div></button></oj-button>
+            </div>
+          </oj-list-item-layout>
+        </div></li><li role="presentation" class="oj-listview-skeleton-container" style="visibility: hidden;"><ul role="presentation" class="oj-listview-group"><li role="presentation" class="oj-listview-item oj-listview-item-layout gridline-hidden"><div class="oj-listview-cell-element oj-listview-skeleton oj-listview-skeleton-line-height oj-animation-skeleton"></div></li><li role="presentation" class="oj-listview-item oj-listview-item-layout gridline-hidden"><div class="oj-listview-cell-element oj-listview-skeleton oj-listview-skeleton-line-height oj-animation-skeleton"></div></li><li role="presentation" class="oj-listview-item oj-listview-item-layout gridline-hidden"><div class="oj-listview-cell-element oj-listview-skeleton oj-listview-skeleton-line-height oj-animation-skeleton"></div></li></ul></li></ul><template slot="itemTemplate" data-oj-as="item">
+          <oj-list-item-layout>
+            <div class="oj-flex-item idcs-signin-common-signin-button-wrapper">
+              <oj-button :id="[['idcs-signin-idp-signin-form-idp-button-' + item.item.data.name]]" :title="[[bundle('signin.signinButtonIDP') + item.item.data.name]]" class="idcs-signin-common-signin-button oj-sm-12" on-oj-action="[[companySubmit]]">
+                <oj-bind-if test="[[!item.item.data.isFontIcon]]">
+                  <img slot="startIcon" class="idcs-signin-idp-signin-form-idp-icon-small" :src="[[item.item.data.iconUrl]]" :alt="[[item.item.data.name]]">
+                </oj-bind-if>
+                <oj-bind-if test="[[item.item.data.isFontIcon]]">
+                <span slot="startIcon" :class="[['idcs-icon idcs-text-md ' + item.item.data.iconUrl]]">
+                </span>
+                </oj-bind-if>
+                <div class="idcs-signin-common-signin-button-separator"> </div>
+                <oj-bind-text value="[[bundle('signin.signinButtonIDP') + item.item.data.name]]"></oj-bind-text>
+              </oj-button>
+            </div>
+          </oj-list-item-layout>
+        </template><div class="oj-listview-status-message oj-listview-status" id="ui-id-4:status" role="status" style="display: none;"><div class="oj-icon oj-listview-loading-icon"></div></div><div class="oj-helper-hidden-accessible" id="ui-id-4:info" aria-live="polite" tabindex="-1"></div><div class="oj-helper-hidden-accessible" id="ui-id-4:loadingDesc" tabindex="-1">Loading</div></oj-list-view>
+    </div></div></div></div></oj-dialog>
+<!--/ko--><!--/oj-bind-if-->
+
+<!--oj-bind-if test='[[!isNewSigninUx]]'--><!--ko if:!isNewSigninUx--><!--/ko--><!--/oj-bind-if-->
+
+<form id="idcs-signin-idp-signin-form-post-redirect-form" name="idcs-idp-basic-signin-form-sso-post-redirect-form" method="POST">
+</form>
+
+</div></div>
+</div>
+<form id="idcs-signin-idp-signin-social-register-form" name="idcs-signin-idp-signin-social-register-form" method="POST">
+  <input name="userProfile" id="idcs-signin-idp-signin-social-register-user-profile" type="hidden">
+</form>
+<!-- /ko --><div data-bind="_ojNodeStorage_" class="oj-subtree-hidden" style="display: none;"></div></oj-module>
+
+  <!--oj-bind-if test='[[isRedwood]]'--><!--ko if:isRedwood-->
+    <div class="oj-flex-item oj-sm-12 oj-sm-padding-2x-top" :class="[[isNewSigninUx ? 'oj-sm-padding-2x-top' : 'idcs-signin-section-forgot-password-padding']]">
+      <a id="idcs-signin-basic-signin-form-need-help-link" :href="[[needHelpLink]]" target="_blank" href="https://docs.oracle.com/en-us/iaas/Content/GSG/Tasks/signinginIdentityDomain.htm">
+        <!--oj-bind-text value='[[bundle('signin.forgotPasswordText')]]'--><!--ko text:bundle('signin.forgotPasswordText')-->Need help signing in?<!--/ko--><!--/oj-bind-text-->
+      </a>
+    </div>
+
+    <!-- Cloud Account Details-->
+    <!--oj-bind-if test='[[isNewSigninUx]]'--><!--ko if:isNewSigninUx-->
+      <!--oj-bind-if test='[[moduleName.value.viewName.indexOf('basic-signin') !== -1 || moduleName.value.viewName.indexOf('idp-signin') !== -1]]'--><!--ko if:moduleName.value.viewName.indexOf('basic-signin') !== -1 || moduleName.value.viewName.indexOf('idp-signin') !== -1-->
+        <div class="oj-flex-item oj-sm-12 oj-sm-padding-10x-top">
+          <oj-accordion id="idcs-signin-cloud-account-details" class="oj-accordion oj-component oj-component-initnode oj-complete" role="group">
+            <oj-collapsible id="idcs-signin-cloud-account-details-collapsible" class="oj-collapsible oj-component oj-collapsed oj-component-initnode oj-complete oj-accordion-collapsible">
+              <div class="oj-collapsible-header-wrapper" style="touch-action: none;"><a tabindex="0" class="oj-component-icon oj-clickable-icon-nocontext oj-collapsible-header-icon oj-collapsible-close-icon" aria-labelledby="oj-collapsible-idcs-signin-cloud-account-details-collapsible-header" role="button" aria-controls="oj-collapsible-idcs-signin-cloud-account-details-collapsible-content" aria-expanded="false"></a><h3 slot="header" class="oj-collapsible-header" id="oj-collapsible-idcs-signin-cloud-account-details-collapsible-header">
+                <span class="oj-ux-ico-cart oj-ux-icon-size-5x oj-sm-padding-2x-end">
+                  <!--oj-bind-text value='[[bundle('signin.generic.cloudAccountDetails')]]'--><!--ko text:bundle('signin.generic.cloudAccountDetails')-->Cloud account details<!--/ko--><!--/oj-bind-text-->
+                </span>
+              </h3></div>
+            
+              <div class="oj-collapsible-wrapper oj-subtree-hidden" style="max-height: 0px; overflow-y: hidden; display: none;"><div class="idcs-signin-cloud-account-details-rw oj-collapsible-content oj-component-content" id="oj-collapsible-idcs-signin-cloud-account-details-collapsible-content" aria-hidden="true">
+                <div class="oj-sm-padding-1x">
+                  <strong><!--oj-bind-text value='[[bundle('signin.generic.tenancy')]]'--><!--ko text:bundle('signin.generic.tenancy')-->Tenancy:<!--/ko--><!--/oj-bind-text--></strong>
+                  <span>
+                    <!--oj-bind-text value='[[tenantName]]'--><!--ko text:tenantName-->adportspaas<!--/ko--><!--/oj-bind-text-->
+                  </span>
+                </div>
+                <div class="oj-sm-padding-1x">
+                  <strong><!--oj-bind-text value='[[bundle('signin.generic.domain')]]'--><!--ko text:bundle('signin.generic.domain')-->Domain:<!--/ko--><!--/oj-bind-text--></strong>
+                  <span>
+                    <!--oj-bind-text value='[[domainName]]'--><!--ko text:domainName-->ewzxdev3<!--/ko--><!--/oj-bind-text-->
+                  </span>
+                </div>
+              </div></div>
+            </oj-collapsible>
+          </oj-accordion>
+        </div>
+      <!--/ko--><!--/oj-bind-if-->
+    <!--/ko--><!--/oj-bind-if-->
+  <!--/ko--><!--/oj-bind-if-->
+
+</div>
+<!-- /ko --><div data-bind="_ojNodeStorage_" class="oj-subtree-hidden" style="display: none;"></div></oj-module>
+          </div><!--/ko-->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!--/ko--><!--/oj-bind-if-->
+
+  <!--oj-bind-if test='[[!isNewSigninUx || isHostedPage]]'--><!--ko if:!isNewSigninUx || isHostedPage--><!--/ko--><!--/oj-bind-if-->
+</div><div data-bind="_ojNodeStorage_" class="oj-subtree-hidden" style="display: none;"></div></oj-idaas-signin-app-shell-rw>
+      <!--/ko--><!--/oj-bind-if-->
+      <!--oj-bind-if test='[[isGovNofornRegion]]'--><!--ko if:isGovNofornRegion--><!--/ko--><!--/oj-bind-if-->
+      <!--oj-bind-if test='[[isGovRegion && !isGovNofornRegion]]'--><!--ko if:isGovRegion && !isGovNofornRegion--><!--/ko--><!--/oj-bind-if-->
+    </div>
+  
+
+<div style="display: none;"></div></body></html>
