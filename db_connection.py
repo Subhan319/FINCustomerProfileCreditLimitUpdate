@@ -20,7 +20,7 @@ def get_connection(user=None,
     """Return a new oracledb connection using the provided args or environment variables.
 
     Example:
-        conn = get_connection(user="ADPERP", password="...", dsn="adpd3atpdb01_high", config_dir=r"C:/.../ATP_DEV3_WALLET14APR2026_1")
+        conn = get_connection(user="USERNAME", password="...", dsn="DNS", config_dir=r"C:/.../ATP_DEV3_WALLET14APR2026_1")
     """
     user = user or os.environ.get("DB_USER")
     password = password or os.environ.get("DB_PASSWORD")
@@ -44,12 +44,12 @@ def get_connection(user=None,
 
 # Default connection parameters (moved from notebook)
 DEFAULT_DB_PARAMS = {
-    "user": "ADPERP",
-    "password": "Chi931P29#2023",
-    "dsn": "adpd3atpdb01_high",
+    "user": "USERNAME",
+    "password": "PASSWORD",
+    "dsn": "DNS",
     "config_dir": r"C:\\Users\\muhammad.ali\\OneDrive - AD Ports Group\\Desktop\\Subhan\\ADPC\\Fusion\\ATP DataBase\\Wallet\\ATP_DEV3_WALLET14APR2026_1",
     "wallet_location": r"C:\\Users\\muhammad.ali\\OneDrive - AD Ports Group\\Desktop\\Subhan\\ADPC\\Fusion\\ATP DataBase\\Wallet\\ATP_DEV3_WALLET14APR2026_1",
-    "wallet_password": "Ocid252oDXB@3Adp",
+    "wallet_password": "WALLETPASSWORD",
 }
 
 
